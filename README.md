@@ -22,9 +22,10 @@ data/
   reference/     PSEN1/PSEN2 topology from UniProtKB (P49768, P49810)
   analysis/      created by notebook 02 (analysis dataset, log of web queries)
 notebooks/
-  01_search_and_screening.ipynb   PRISMA counts, reviewer agreement (Python)
-  02_variant_processing.ipynb     residue check, structural region, VariantValidator, ClinVar, gnomAD (Python)
-  03_statistics.ipynb             mixed models for H1-H4 (R)
+  00_start_here.ipynb             one-time Colab setup and checks
+  01_search_and_screening.ipynb   PRISMA counts, reviewer agreement
+  02_variant_processing.ipynb     residue check, structural region, VariantValidator, ClinVar, gnomAD
+  03_statistics.ipynb             mixed models for H1-H4 (R code via rpy2)
 scripts/
   run_search.py      reproduces the PubMed and Europe PMC searches
   variant_tools.py   helper functions used by notebook 02
@@ -48,16 +49,24 @@ The exact queries are in `scripts/run_search.py`. Re-running the script later re
 ## Workflow
 
 1. **Screening** – two independent reviewers screen `data/search/screening_set.ris` in Rayyan (or fill the decision columns of `screening_set.csv`). Notebook 01 reports agreement and PRISMA counts.
-2. **Extraction** – copy `data/extraction/extraction_template.csv` to `data/extraction/extraction.csv` and fill it as described in `data_dictionary.csv`. Values that are not reported are coded `NR`, never estimated. Every row records where in the paper its values come from.
+2. **Extraction** – fill `MyDrive/Alzheimer-/extraction.csv` (created by notebook 00 from `data/extraction/extraction_template.csv`) as described in `data_dictionary.csv`. Values that are not reported are coded `NR`, never estimated. Every row records where in the paper its values come from.
 3. **Variant processing** – notebook 02. Rows whose reported reference residue does not match UniProt, or whose change cannot be parsed (e.g. exon deletions), are listed for manual review and are not passed to the analysis automatically.
-4. **Statistics** – notebook 03 in an R runtime.
+4. **Statistics** – notebook 03.
 
 ## Running on Google Colab
 
-Open a notebook with `https://colab.research.google.com/github/Sajjadeslamkhah/Alzheimer-/blob/main/notebooks/<notebook>.ipynb`.
-Notebooks 01 and 02 use the Python runtime; notebook 03 needs **Runtime → Change runtime type → R**.
+Start with notebook 00: it explains the one-time setup (a read-only GitHub token stored in Colab Secrets as `GITHUB_TOKEN`, because the repository is private) and creates the project folder `MyDrive/Alzheimer-` in Google Drive.
 
-Run the tests before using the helper functions:
+| Notebook | Purpose | Open |
+|---|---|---|
+| 00 | One-time setup and checks | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Sajjadeslamkhah/Alzheimer-/blob/main/notebooks/00_start_here.ipynb) |
+| 01 | Search records, PRISMA counts, reviewer agreement | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Sajjadeslamkhah/Alzheimer-/blob/main/notebooks/01_search_and_screening.ipynb) |
+| 02 | Variant processing, analysis dataset | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Sajjadeslamkhah/Alzheimer-/blob/main/notebooks/02_variant_processing.ipynb) |
+| 03 | Mixed models for H1–H4 (R via rpy2) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Sajjadeslamkhah/Alzheimer-/blob/main/notebooks/03_statistics.ipynb) |
+
+All notebooks use the standard Python runtime. Inputs that you fill (the extraction sheet) and all outputs are kept in `MyDrive/Alzheimer-`, so nothing is lost when a Colab session ends.
+
+To run the tests locally:
 
 ```
 pip install -r requirements.txt
