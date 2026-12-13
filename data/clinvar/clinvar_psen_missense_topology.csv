@@ -1,0 +1,534 @@
+gene,uid,accession,title,single_gene,classification,review_status,ref_aa,pos,alt_aa,group,missense,region_label,membrane
+PSEN1,5042870,VCV005042870,NM_000021.4(PSEN1):c.1158C>G (p.Phe386Leu),True,Likely pathogenic,"criteria provided, single submitter",F,386.0,L,P/LP,True,TM7,True
+PSEN1,5042869,VCV005042869,NM_000021.4(PSEN1):c.313T>G (p.Phe105Val),True,Likely pathogenic,"criteria provided, single submitter",F,105.0,V,P/LP,True,Lumenal,False
+PSEN1,5018176,VCV005018176,NM_000021.4(PSEN1):c.454G>C (p.Val152Leu),True,Uncertain significance,"criteria provided, single submitter",V,152.0,L,VUS,True,TM2,True
+PSEN1,5001735,VCV005001735,NM_000021.4(PSEN1):c.253C>T (p.Leu85Phe),True,Uncertain significance,"criteria provided, single submitter",L,85.0,F,VUS,True,TM1,True
+PSEN1,4978235,VCV004978235,NM_000021.4(PSEN1):c.609G>C (p.Trp203Cys),True,Uncertain significance,"criteria provided, single submitter",W,203.0,C,VUS,True,TM4,True
+PSEN1,4922312,VCV004922312,NM_000021.4(PSEN1):c.866C>T (p.Ser289Phe),True,Uncertain significance,"criteria provided, single submitter",S,289.0,F,VUS,True,Cytoplasmic,False
+PSEN1,4922309,VCV004922309,NM_000021.4(PSEN1):c.392A>T (p.His131Leu),True,Uncertain significance,"criteria provided, single submitter",H,131.0,L,VUS,True,Lumenal,False
+PSEN1,4922308,VCV004922308,NM_000021.4(PSEN1):c.272T>C (p.Leu91Pro),True,Uncertain significance,"criteria provided, single submitter",L,91.0,P,VUS,True,TM1,True
+PSEN1,4922307,VCV004922307,NM_000021.4(PSEN1):c.245T>A (p.Val82Glu),True,Uncertain significance,"criteria provided, single submitter",V,82.0,E,VUS,True,Cytoplasmic,False
+PSEN1,4890901,VCV004890901,NM_000021.4(PSEN1):c.844C>A (p.Leu282Ile),True,Likely pathogenic,"criteria provided, single submitter",L,282.0,I,P/LP,True,Cytoplasmic,False
+PSEN1,4862601,VCV004862601,NM_000021.4(PSEN1):c.1016A>T (p.Glu339Val),True,Uncertain significance,"criteria provided, single submitter",E,339.0,V,VUS,True,Cytoplasmic,False
+PSEN1,4854876,VCV004854876,NM_000021.4(PSEN1):c.547G>A (p.Gly183Arg),True,Uncertain significance,"criteria provided, single submitter",G,183.0,R,VUS,True,TM3,True
+PSEN1,4854073,VCV004854073,NM_000021.4(PSEN1):c.659G>T (p.Arg220Leu),True,Uncertain significance,"criteria provided, single submitter",R,220.0,L,VUS,True,Cytoplasmic,False
+PSEN1,4853368,VCV004853368,NM_000021.4(PSEN1):c.526T>A (p.Phe176Ile),True,Uncertain significance,"criteria provided, single submitter",F,176.0,I,VUS,True,TM3,True
+PSEN1,4849955,VCV004849955,NM_000021.4(PSEN1):c.1268T>C (p.Leu423Ser),True,Likely pathogenic,no assertion criteria provided,L,423.0,S,P/LP,True,TM8,True
+PSEN1,4849954,VCV004849954,NM_000021.4(PSEN1):c.701C>T (p.Ala234Val),True,Likely pathogenic,no assertion criteria provided,A,234.0,V,P/LP,True,TM5,True
+PSEN1,4849953,VCV004849953,NM_000021.4(PSEN1):c.1258C>G (p.Leu420Val),True,Uncertain significance,no assertion criteria provided,L,420.0,V,VUS,True,TM8,True
+PSEN1,4849952,VCV004849952,NM_000021.4(PSEN1):c.238A>C (p.Lys80Gln),True,Pathogenic,no assertion criteria provided,K,80.0,Q,P/LP,True,Cytoplasmic,False
+PSEN1,4849944,VCV004849944,NM_000021.4(PSEN1):c.217C>G (p.Leu73Val),True,Likely pathogenic,no assertion criteria provided,L,73.0,V,P/LP,True,Cytoplasmic,False
+PSEN1,4840648,VCV004840648,NM_000021.4(PSEN1):c.29A>G (p.Tyr10Cys),True,Uncertain significance,"criteria provided, single submitter",Y,10.0,C,VUS,True,Cytoplasmic,False
+PSEN1,4838630,VCV004838630,NM_000021.4(PSEN1):c.1325G>A (p.Gly442Glu),True,Uncertain significance,"criteria provided, single submitter",G,442.0,E,VUS,True,TM9,True
+PSEN1,4791707,VCV004791707,NM_000021.4(PSEN1):c.170G>T (p.Gly57Val),True,Uncertain significance,"criteria provided, single submitter",G,57.0,V,VUS,True,Cytoplasmic,False
+PSEN1,4783777,VCV004783777,NM_000021.4(PSEN1):c.1164C>G (p.Phe388Leu),True,Pathogenic,"criteria provided, single submitter",F,388.0,L,P/LP,True,TM7,True
+PSEN1,4783727,VCV004783727,NM_000021.4(PSEN1):c.725C>A (p.Pro242His),True,Uncertain significance,"criteria provided, single submitter",P,242.0,H,VUS,True,Lumenal,False
+PSEN1,4689754,VCV004689754,NM_000021.4(PSEN1):c.263C>A (p.Pro88His),True,Likely pathogenic,"criteria provided, single submitter",P,88.0,H,P/LP,True,TM1,True
+PSEN1,4689266,VCV004689266,NM_000021.4(PSEN1):c.422G>T (p.Ser141Ile),True,Uncertain significance,"criteria provided, single submitter",S,141.0,I,VUS,True,TM2,True
+PSEN1,4687811,VCV004687811,NM_000021.4(PSEN1):c.74C>G (p.Thr25Ser),True,Uncertain significance,"criteria provided, single submitter",T,25.0,S,VUS,True,Cytoplasmic,False
+PSEN1,4682122,VCV004682122,NM_000021.4(PSEN1):c.314T>C (p.Phe105Ser),True,Likely pathogenic,"criteria provided, single submitter",F,105.0,S,P/LP,True,Lumenal,False
+PSEN1,4628555,VCV004628555,NM_000021.4(PSEN1):c.397A>G (p.Ile133Val),True,Uncertain significance,"criteria provided, multiple submitters, no conflicts",I,133.0,V,VUS,True,TM2,True
+PSEN1,4541884,VCV004541884,NM_000021.4(PSEN1):c.136C>T (p.His46Tyr),True,Uncertain significance,"criteria provided, single submitter",H,46.0,Y,VUS,True,Cytoplasmic,False
+PSEN1,4537112,VCV004537112,NM_000021.4(PSEN1):c.874A>G (p.Met292Val),True,Uncertain significance,"criteria provided, single submitter",M,292.0,V,VUS,True,Cytoplasmic,False
+PSEN1,4535824,VCV004535824,NM_000021.4(PSEN1):c.1162T>A (p.Phe388Ile),True,Uncertain significance,"criteria provided, single submitter",F,388.0,I,VUS,True,TM7,True
+PSEN1,4398894,VCV004398894,NM_000021.4(PSEN1):c.1006T>G (p.Phe336Val),True,,,F,336.0,V,Other/none,True,Cytoplasmic,False
+PSEN1,4398890,VCV004398890,NM_000021.4(PSEN1):c.775G>A (p.Val259Met),True,,,V,259.0,M,Other/none,True,TM6,True
+PSEN1,4291830,VCV004291830,NM_000021.4(PSEN1):c.1364C>T (p.Pro455Leu),True,Uncertain significance,"criteria provided, single submitter",P,455.0,L,VUS,True,Lumenal,False
+PSEN1,4146158,VCV004146158,NM_000021.4(PSEN1):c.490G>A (p.Ala164Thr),True,Uncertain significance,"criteria provided, single submitter",A,164.0,T,VUS,True,Cytoplasmic,False
+PSEN1,4079825,VCV004079825,NM_000021.4(PSEN1):c.815T>A (p.Val272Asp),True,Uncertain significance,"criteria provided, single submitter",V,272.0,D,VUS,True,TM6,True
+PSEN1,4071989,VCV004071989,NM_000021.4(PSEN1):c.784T>G (p.Leu262Val),True,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",L,262.0,V,P/LP,True,TM6,True
+PSEN1,3901841,VCV003901841,NM_000021.4(PSEN1):c.336G>T (p.Gln112His),True,Likely pathogenic,"criteria provided, single submitter",Q,112.0,H,P/LP,True,Lumenal,False
+PSEN1,3901839,VCV003901839,NM_000021.4(PSEN1):c.1184A>G (p.Lys395Arg),True,Likely pathogenic,"criteria provided, single submitter",K,395.0,R,P/LP,True,TM7,True
+PSEN1,3901838,VCV003901838,NM_000021.4(PSEN1):c.1168A>G (p.Ser390Gly),True,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",S,390.0,G,Conflicting,True,TM7,True
+PSEN1,3899286,VCV003899286,NM_000021.4(PSEN1):c.844C>T (p.Leu282Phe),True,Likely pathogenic,"criteria provided, single submitter",L,282.0,F,P/LP,True,Cytoplasmic,False
+PSEN1,3898609,VCV003898609,NM_000021.4(PSEN1):c.446T>C (p.Leu149Pro),True,Uncertain significance,"criteria provided, multiple submitters, no conflicts",L,149.0,P,VUS,True,TM2,True
+PSEN1,3896100,VCV003896100,NM_000021.4(PSEN1):c.1318A>G (p.Thr440Ala),True,Uncertain significance,"criteria provided, single submitter",T,440.0,A,VUS,True,TM9,True
+PSEN1,3892201,VCV003892201,NM_000021.4(PSEN1):c.395C>T (p.Ser132Leu),True,Uncertain significance,"criteria provided, single submitter",S,132.0,L,VUS,True,Lumenal,False
+PSEN1,3784245,VCV003784245,NM_000021.4(PSEN1):c.1025C>T (p.Ala342Val),True,Uncertain significance,"criteria provided, single submitter",A,342.0,V,VUS,True,Cytoplasmic,False
+PSEN1,3762204,VCV003762204,NM_000021.4(PSEN1):c.73A>G (p.Thr25Ala),True,Uncertain significance,"criteria provided, single submitter",T,25.0,A,VUS,True,Cytoplasmic,False
+PSEN1,3761050,VCV003761050,NM_000021.4(PSEN1):c.1051C>T (p.His351Tyr),True,Uncertain significance,"criteria provided, single submitter",H,351.0,Y,VUS,True,Cytoplasmic,False
+PSEN1,3760975,VCV003760975,NM_000021.4(PSEN1):c.47T>G (p.Met16Arg),True,Uncertain significance,"criteria provided, multiple submitters, no conflicts",M,16.0,R,VUS,True,Cytoplasmic,False
+PSEN1,3760947,VCV003760947,NM_000021.4(PSEN1):c.1181G>A (p.Gly394Asp),True,Uncertain significance,"criteria provided, single submitter",G,394.0,D,VUS,True,TM7,True
+PSEN1,3760850,VCV003760850,NM_000021.4(PSEN1):c.442A>C (p.Ile148Leu),True,Uncertain significance,"criteria provided, single submitter",I,148.0,L,VUS,True,TM2,True
+PSEN1,3759253,VCV003759253,NM_000021.4(PSEN1):c.1300G>A (p.Ala434Thr),True,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",A,434.0,T,Conflicting,True,TM9,True
+PSEN1,3759252,VCV003759252,NM_000021.4(PSEN1):c.416T>A (p.Met139Lys),True,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",M,139.0,K,P/LP,True,TM2,True
+PSEN1,3759251,VCV003759251,NM_000021.4(PSEN1):c.235G>A (p.Ala79Thr),True,Uncertain significance,"criteria provided, single submitter",A,79.0,T,VUS,True,Cytoplasmic,False
+PSEN1,3758313,VCV003758313,NM_000021.4(PSEN1):c.1388A>G (p.His463Arg),True,Uncertain significance,"criteria provided, single submitter",H,463.0,R,VUS,True,Lumenal,False
+PSEN1,3757475,VCV003757475,NM_000021.4(PSEN1):c.836A>T (p.Asn279Ile),True,Uncertain significance,"criteria provided, single submitter",N,279.0,I,VUS,True,Cytoplasmic,False
+PSEN1,3754497,VCV003754497,NM_000021.4(PSEN1):c.421A>G (p.Ser141Gly),True,Uncertain significance,"criteria provided, single submitter",S,141.0,G,VUS,True,TM2,True
+PSEN1,3748764,VCV003748764,NM_000021.4(PSEN1):c.1060A>G (p.Thr354Ala),True,Uncertain significance,"criteria provided, single submitter",T,354.0,A,VUS,True,Cytoplasmic,False
+PSEN1,3748568,VCV003748568,NM_000021.4(PSEN1):c.221C>G (p.Thr74Arg),True,Uncertain significance,"criteria provided, single submitter",T,74.0,R,VUS,True,Cytoplasmic,False
+PSEN1,3629579,VCV003629579,NM_000021.4(PSEN1):c.179G>A (p.Arg60Gln),True,Uncertain significance,"criteria provided, single submitter",R,60.0,Q,VUS,True,Cytoplasmic,False
+PSEN1,3426733,VCV003426733,NM_000021.4(PSEN1):c.904G>A (p.Asp302Asn),True,Uncertain significance,"criteria provided, single submitter",D,302.0,N,VUS,True,Cytoplasmic,False
+PSEN1,3426732,VCV003426732,NM_000021.4(PSEN1):c.568A>G (p.Asn190Asp),True,Uncertain significance,"criteria provided, single submitter",N,190.0,D,VUS,True,Lumenal,False
+PSEN1,3426730,VCV003426730,NM_000021.4(PSEN1):c.901G>A (p.Gly301Arg),True,Uncertain significance,"criteria provided, single submitter",G,301.0,R,VUS,True,Cytoplasmic,False
+PSEN1,3393221,VCV003393221,NM_000021.4(PSEN1):c.1087G>A (p.Glu363Lys),True,Uncertain significance,"criteria provided, single submitter",E,363.0,K,VUS,True,Cytoplasmic,False
+PSEN1,3391054,VCV003391054,NM_000021.4(PSEN1):c.584A>G (p.Tyr195Cys),True,Uncertain significance,"criteria provided, single submitter",Y,195.0,C,VUS,True,TM4,True
+PSEN1,3381122,VCV003381122,NM_000021.4(PSEN1):c.849T>G (p.Phe283Leu),True,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",F,283.0,L,P/LP,True,Cytoplasmic,False
+PSEN1,3376663,VCV003376663,NM_000021.4(PSEN1):c.722T>C (p.Leu241Pro),True,Likely pathogenic,"criteria provided, single submitter",L,241.0,P,P/LP,True,TM5,True
+PSEN1,3367638,VCV003367638,NM_000021.4(PSEN1):c.121A>G (p.Arg41Gly),True,Uncertain significance,"criteria provided, single submitter",R,41.0,G,VUS,True,Cytoplasmic,False
+PSEN1,3366418,VCV003366418,NM_000021.4(PSEN1):c.298A>C (p.Ile100Leu),True,Uncertain significance,"criteria provided, single submitter",I,100.0,L,VUS,True,TM1,True
+PSEN1,3360874,VCV003360874,NM_000021.4(PSEN1):c.1309A>T (p.Ile437Phe),True,Uncertain significance,"criteria provided, single submitter",I,437.0,F,VUS,True,TM9,True
+PSEN1,3340736,VCV003340736,NM_000021.4(PSEN1):c.508T>C (p.Ser170Pro),True,Pathogenic,"criteria provided, single submitter",S,170.0,P,P/LP,True,TM3,True
+PSEN1,3339997,VCV003339997,NM_000021.4(PSEN1):c.437T>C (p.Met146Thr),True,Likely pathogenic,"criteria provided, single submitter",M,146.0,T,P/LP,True,TM2,True
+PSEN1,3339410,VCV003339410,NM_000021.4(PSEN1):c.163C>A (p.Pro55Thr),True,Uncertain significance,"criteria provided, single submitter",P,55.0,T,VUS,True,Cytoplasmic,False
+PSEN1,3339117,VCV003339117,NM_000021.4(PSEN1):c.632T>C (p.Ile211Thr),True,Uncertain significance,"criteria provided, single submitter",I,211.0,T,VUS,True,TM4,True
+PSEN1,3310852,VCV003310852,NM_000021.4(PSEN1):c.943T>C (p.Tyr315His),True,Uncertain significance,"criteria provided, single submitter",Y,315.0,H,VUS,True,Cytoplasmic,False
+PSEN1,3251561,VCV003251561,NM_000021.4(PSEN1):c.118G>A (p.Asp40Asn),True,Uncertain significance,"criteria provided, single submitter",D,40.0,N,VUS,True,Cytoplasmic,False
+PSEN1,3239494,VCV003239494,NM_000021.4(PSEN1):c.1333T>G (p.Phe445Val),True,Uncertain significance,"criteria provided, single submitter",F,445.0,V,VUS,True,TM9,True
+PSEN1,3233284,VCV003233284,NM_000021.4(PSEN1):c.438G>C (p.Met146Ile),True,Pathogenic,"criteria provided, single submitter",M,146.0,I,P/LP,True,TM2,True
+PSEN1,3220180,VCV003220180,NM_000021.4(PSEN1):c.1381G>T (p.Ala461Ser),True,Uncertain significance,"criteria provided, single submitter",A,461.0,S,VUS,True,Lumenal,False
+PSEN1,3045412,VCV003045412,NM_000021.4(PSEN1):c.1142T>A (p.Leu381His),True,Uncertain significance,no assertion criteria provided,L,381.0,H,VUS,True,TM7,True
+PSEN1,2953469,VCV002953469,NM_000021.4(PSEN1):c.895G>T (p.Ala299Ser),True,Uncertain significance,"criteria provided, single submitter",A,299.0,S,VUS,True,Cytoplasmic,False
+PSEN1,2951218,VCV002951218,NM_000021.4(PSEN1):c.256T>C (p.Phe86Leu),True,Uncertain significance,"criteria provided, single submitter",F,86.0,L,VUS,True,TM1,True
+PSEN1,2948542,VCV002948542,NM_000021.4(PSEN1):c.908C>T (p.Pro303Leu),True,Uncertain significance,"criteria provided, multiple submitters, no conflicts",P,303.0,L,VUS,True,Cytoplasmic,False
+PSEN1,2939037,VCV002939037,NM_000021.4(PSEN1):c.491C>A (p.Ala164Asp),True,Uncertain significance,"criteria provided, single submitter",A,164.0,D,VUS,True,Cytoplasmic,False
+PSEN1,2926113,VCV002926113,NM_000021.4(PSEN1):c.592G>C (p.Val198Leu),True,Uncertain significance,"criteria provided, single submitter",V,198.0,L,VUS,True,TM4,True
+PSEN1,2925522,VCV002925522,NM_000021.4(PSEN1):c.250A>G (p.Met84Val),True,Pathogenic,"criteria provided, single submitter",M,84.0,V,P/LP,True,TM1,True
+PSEN1,2924220,VCV002924220,NM_000021.4(PSEN1):c.323G>A (p.Arg108Gln),True,Uncertain significance,"criteria provided, single submitter",R,108.0,Q,VUS,True,Lumenal,False
+PSEN1,2923936,VCV002923936,NM_000021.4(PSEN1):c.1087G>C (p.Glu363Gln),True,Uncertain significance,"criteria provided, single submitter",E,363.0,Q,VUS,True,Cytoplasmic,False
+PSEN1,2923571,VCV002923571,NM_000021.4(PSEN1):c.1055G>A (p.Arg352His),True,Likely benign,"criteria provided, single submitter",R,352.0,H,B/LB,True,Cytoplasmic,False
+PSEN1,2922173,VCV002922173,NM_000021.4(PSEN1):c.1306C>G (p.Pro436Ala),True,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",P,436.0,A,Conflicting,True,TM9,True
+PSEN1,2691576,VCV002691576,NM_000021.4(PSEN1):c.1132G>A (p.Gly378Arg),True,Uncertain significance,"criteria provided, multiple submitters, no conflicts",G,378.0,R,VUS,True,Cytoplasmic,False
+PSEN1,2684318,VCV002684318,NM_000021.4(PSEN1):c.779C>G (p.Ala260Gly),True,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",A,260.0,G,Conflicting,True,TM6,True
+PSEN1,2684317,VCV002684317,NM_000021.4(PSEN1):c.697A>C (p.Met233Leu),True,Pathogenic,"criteria provided, single submitter",M,233.0,L,P/LP,True,TM5,True
+PSEN1,2636720,VCV002636720,NM_000021.4(PSEN1):c.471G>T (p.Arg157Ser),True,Uncertain significance,"criteria provided, single submitter",R,157.0,S,VUS,True,Cytoplasmic,False
+PSEN1,2633056,VCV002633056,NM_000021.4(PSEN1):c.252G>T (p.Met84Ile),True,Uncertain significance,"criteria provided, single submitter",M,84.0,I,VUS,True,TM1,True
+PSEN1,2632857,VCV002632857,NM_000021.4(PSEN1):c.691G>T (p.Ala231Ser),True,Uncertain significance,"criteria provided, single submitter",A,231.0,S,VUS,True,TM5,True
+PSEN1,2632484,VCV002632484,NM_000021.4(PSEN1):c.1156T>A (p.Phe386Ile),True,Likely pathogenic,"criteria provided, single submitter",F,386.0,I,P/LP,True,TM7,True
+PSEN1,2585155,VCV002585155,NM_000021.4(PSEN1):c.1156T>G (p.Phe386Val),True,Uncertain significance,"criteria provided, multiple submitters, no conflicts",F,386.0,V,VUS,True,TM7,True
+PSEN1,2577038,VCV002577038,NM_000021.4(PSEN1):c.95A>G (p.Asn32Ser),True,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",N,32.0,S,Conflicting,True,Cytoplasmic,False
+PSEN1,2573620,VCV002573620,NM_000021.4(PSEN1):c.485T>C (p.Ile162Thr),True,Uncertain significance,"criteria provided, single submitter",I,162.0,T,VUS,True,Cytoplasmic,False
+PSEN1,2504614,VCV002504614,NM_000021.4(PSEN1):c.832A>G (p.Arg278Gly),True,Likely pathogenic,"criteria provided, single submitter",R,278.0,G,P/LP,True,Cytoplasmic,False
+PSEN1,2446439,VCV002446439,NM_000021.4(PSEN1):c.1301C>T (p.Ala434Val),True,Likely pathogenic,"criteria provided, single submitter",A,434.0,V,P/LP,True,TM9,True
+PSEN1,2446248,VCV002446248,NM_000021.4(PSEN1):c.935A>C (p.Asn312Thr),True,Uncertain significance,"criteria provided, single submitter",N,312.0,T,VUS,True,Cytoplasmic,False
+PSEN1,2419054,VCV002419054,NM_000021.4(PSEN1):c.766T>A (p.Tyr256Asn),True,Pathogenic,"criteria provided, single submitter",Y,256.0,N,P/LP,True,TM6,True
+PSEN1,2305774,VCV002305774,NM_000021.4(PSEN1):c.124C>G (p.Arg42Gly),True,Uncertain significance,"criteria provided, multiple submitters, no conflicts",R,42.0,G,VUS,True,Cytoplasmic,False
+PSEN1,2199958,VCV002199958,NM_000021.4(PSEN1):c.842C>T (p.Thr281Met),True,Uncertain significance,"criteria provided, single submitter",T,281.0,M,VUS,True,Cytoplasmic,False
+PSEN1,2137604,VCV002137604,NM_000021.4(PSEN1):c.476A>T (p.Tyr159Phe),True,Pathogenic,"criteria provided, single submitter",Y,159.0,F,P/LP,True,Cytoplasmic,False
+PSEN1,2137603,VCV002137603,NM_000021.4(PSEN1):c.427A>G (p.Ile143Val),True,Likely pathogenic,"criteria provided, single submitter",I,143.0,V,P/LP,True,TM2,True
+PSEN1,2137602,VCV002137602,NM_000021.4(PSEN1):c.392A>G (p.His131Arg),True,Uncertain significance,"criteria provided, single submitter",H,131.0,R,VUS,True,Lumenal,False
+PSEN1,2124579,VCV002124579,NM_000021.4(PSEN1):c.936T>G (p.Asn312Lys),True,Uncertain significance,"criteria provided, single submitter",N,312.0,K,VUS,True,Cytoplasmic,False
+PSEN1,2107140,VCV002107140,NM_000021.4(PSEN1):c.466T>C (p.Tyr156His),True,Uncertain significance,"criteria provided, single submitter",Y,156.0,H,VUS,True,Cytoplasmic,False
+PSEN1,2101497,VCV002101497,NM_000021.4(PSEN1):c.550G>A (p.Glu184Lys),True,Uncertain significance,"criteria provided, single submitter",E,184.0,K,VUS,True,TM3,True
+PSEN1,2100944,VCV002100944,NM_000021.4(PSEN1):c.1094C>T (p.Ser365Phe),True,Uncertain significance,"criteria provided, single submitter",S,365.0,F,VUS,True,Cytoplasmic,False
+PSEN1,2094397,VCV002094397,NM_000021.4(PSEN1):c.352T>G (p.Phe118Val),True,Uncertain significance,"criteria provided, single submitter",F,118.0,V,VUS,True,Lumenal,False
+PSEN1,2067074,VCV002067074,NM_000021.4(PSEN1):c.679A>C (p.Ile227Leu),True,Uncertain significance,"criteria provided, multiple submitters, no conflicts",I,227.0,L,VUS,True,TM5,True
+PSEN1,2056809,VCV002056809,NM_000021.4(PSEN1):c.1223T>C (p.Ile408Thr),True,Uncertain significance,"criteria provided, single submitter",I,408.0,T,VUS,True,TM8,True
+PSEN1,2048200,VCV002048200,NM_000021.4(PSEN1):c.679A>G (p.Ile227Val),True,Uncertain significance,"criteria provided, single submitter",I,227.0,V,VUS,True,TM5,True
+PSEN1,2042091,VCV002042091,NM_000021.4(PSEN1):c.871A>G (p.Thr291Ala),True,Uncertain significance,"criteria provided, single submitter",T,291.0,A,VUS,True,Cytoplasmic,False
+PSEN1,2028849,VCV002028849,NM_000021.4(PSEN1):c.274T>A (p.Cys92Ser),True,Pathogenic,"criteria provided, multiple submitters, no conflicts",C,92.0,S,P/LP,True,TM1,True
+PSEN1,1997508,VCV001997508,NM_000021.4(PSEN1):c.252G>C (p.Met84Ile),True,Likely pathogenic,"criteria provided, single submitter",M,84.0,I,P/LP,True,TM1,True
+PSEN1,1981356,VCV001981356,NM_000021.4(PSEN1):c.876G>C (p.Met292Ile),True,Uncertain significance,"criteria provided, single submitter",M,292.0,I,VUS,True,Cytoplasmic,False
+PSEN1,1968278,VCV001968278,NM_000021.4(PSEN1):c.123A>T (p.Arg41Ser),True,Uncertain significance,"criteria provided, multiple submitters, no conflicts",R,41.0,S,VUS,True,Cytoplasmic,False
+PSEN1,1917985,VCV001917985,NM_000021.4(PSEN1):c.845T>C (p.Leu282Pro),True,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",L,282.0,P,P/LP,True,Cytoplasmic,False
+PSEN1,1806961,VCV001806961,NM_000021.4(PSEN1):c.496C>T (p.Leu166Phe),True,Likely pathogenic,"criteria provided, single submitter",L,166.0,F,P/LP,True,Cytoplasmic,False
+PSEN1,1806873,VCV001806873,NM_000021.4(PSEN1):c.1184A>T (p.Lys395Ile),True,Uncertain significance,"criteria provided, multiple submitters, no conflicts",K,395.0,I,VUS,True,TM7,True
+PSEN1,1806838,VCV001806838,NM_000021.4(PSEN1):c.519G>T (p.Leu173Phe),True,Likely pathogenic,"criteria provided, single submitter",L,173.0,F,P/LP,True,TM3,True
+PSEN1,1805408,VCV001805408,NM_000021.4(PSEN1):c.308T>A (p.Val103Asp),True,Likely pathogenic,"criteria provided, single submitter",V,103.0,D,P/LP,True,TM1,True
+PSEN1,1709834,VCV001709834,NM_000021.4(PSEN1):c.808A>G (p.Met270Val),True,Uncertain significance,"criteria provided, multiple submitters, no conflicts",M,270.0,V,VUS,True,TM6,True
+PSEN1,1705317,VCV001705317,NM_000021.4(PSEN1):c.1163T>C (p.Phe388Ser),True,Uncertain significance,"criteria provided, single submitter",F,388.0,S,VUS,True,TM7,True
+PSEN1,1644912,VCV001644912,NM_000021.4(PSEN1):c.1063C>T (p.Pro355Ser),True,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",P,355.0,S,Conflicting,True,Cytoplasmic,False
+PSEN1,1582098,VCV001582098,NM_000021.4(PSEN1):c.145C>G (p.Pro49Ala),True,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",P,49.0,A,Conflicting,True,Cytoplasmic,False
+PSEN1,1489371,VCV001489371,NM_000021.4(PSEN1):c.745A>T (p.Ile249Phe),True,Likely pathogenic,"criteria provided, single submitter",I,249.0,F,P/LP,True,TM6,True
+PSEN1,1458372,VCV001458372,NM_000021.4(PSEN1):c.838G>A (p.Glu280Lys),True,Pathogenic,"criteria provided, single submitter",E,280.0,K,P/LP,True,Cytoplasmic,False
+PSEN1,1453682,VCV001453682,NM_000021.4(PSEN1):c.750G>T (p.Leu250Phe),True,Pathogenic,"criteria provided, single submitter",L,250.0,F,P/LP,True,TM6,True
+PSEN1,1450587,VCV001450587,NM_000021.4(PSEN1):c.1129A>T (p.Arg377Trp),True,Pathogenic,"criteria provided, single submitter",R,377.0,W,P/LP,True,Cytoplasmic,False
+PSEN1,1446843,VCV001446843,NM_000021.4(PSEN1):c.367G>C (p.Glu123Gln),True,Uncertain significance,"criteria provided, multiple submitters, no conflicts",E,123.0,Q,VUS,True,Lumenal,False
+PSEN1,1441953,VCV001441953,NM_000021.4(PSEN1):c.918A>C (p.Gln306His),True,Uncertain significance,"criteria provided, single submitter",Q,306.0,H,VUS,True,Cytoplasmic,False
+PSEN1,1438231,VCV001438231,NM_000021.4(PSEN1):c.955A>T (p.Ser319Cys),True,Uncertain significance,"criteria provided, single submitter",S,319.0,C,VUS,True,Cytoplasmic,False
+PSEN1,1428967,VCV001428967,NM_000021.4(PSEN1):c.370A>G (p.Thr124Ala),True,Uncertain significance,"criteria provided, single submitter",T,124.0,A,VUS,True,Lumenal,False
+PSEN1,1408622,VCV001408622,NM_000021.4(PSEN1):c.1003G>A (p.Gly335Arg),True,Uncertain significance,"criteria provided, single submitter",G,335.0,R,VUS,True,Cytoplasmic,False
+PSEN1,1390006,VCV001390006,NM_000021.4(PSEN1):c.560A>C (p.Lys187Thr),True,Uncertain significance,"criteria provided, single submitter",K,187.0,T,VUS,True,TM3,True
+PSEN1,1388899,VCV001388899,NM_000021.4(PSEN1):c.442A>G (p.Ile148Val),True,Uncertain significance,"criteria provided, single submitter",I,148.0,V,VUS,True,TM2,True
+PSEN1,1385206,VCV001385206,NM_000021.4(PSEN1):c.932A>G (p.Lys311Arg),True,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",K,311.0,R,Conflicting,True,Cytoplasmic,False
+PSEN1,1374628,VCV001374628,NM_000021.4(PSEN1):c.640C>A (p.His214Asn),True,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",H,214.0,N,Conflicting,True,TM4,True
+PSEN1,1365955,VCV001365955,NM_000021.4(PSEN1):c.571G>A (p.Val191Ile),True,Uncertain significance,"criteria provided, single submitter",V,191.0,I,VUS,True,Lumenal,False
+PSEN1,1360165,VCV001360165,NM_000021.4(PSEN1):c.1081G>C (p.Val361Leu),True,Uncertain significance,"criteria provided, single submitter",V,361.0,L,VUS,True,Cytoplasmic,False
+PSEN1,1318725,VCV001318725,NM_000021.4(PSEN1):c.1234G>A (p.Val412Ile),True,Uncertain significance,"criteria provided, multiple submitters, no conflicts",V,412.0,I,VUS,True,TM8,True
+PSEN1,1315928,VCV001315928,NM_000021.4(PSEN1):c.221C>T (p.Thr74Ile),True,Uncertain significance,"criteria provided, single submitter",T,74.0,I,VUS,True,Cytoplasmic,False
+PSEN1,1184946,VCV001184946,NM_000021.4(PSEN1):c.625G>C (p.Gly209Arg),True,Pathogenic,"criteria provided, single submitter",G,209.0,R,P/LP,True,TM4,True
+PSEN1,1178343,VCV001178343,NM_000021.4(PSEN1):c.1279A>G (p.Ile427Val),True,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",I,427.0,V,Conflicting,True,TM8,True
+PSEN1,1178342,VCV001178342,NM_000021.4(PSEN1):c.1247T>C (p.Ile416Thr),True,Pathogenic,"criteria provided, multiple submitters, no conflicts",I,416.0,T,P/LP,True,TM8,True
+PSEN1,1178341,VCV001178341,NM_000021.4(PSEN1):c.782T>C (p.Val261Ala),True,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",V,261.0,A,Conflicting,True,TM6,True
+PSEN1,1077580,VCV001077580,NM_000021.4(PSEN1):c.161G>A (p.Arg54Gln),True,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",R,54.0,Q,Conflicting,True,Cytoplasmic,False
+PSEN1,1045636,VCV001045636,NM_000021.4(PSEN1):c.667C>A (p.Gln223Lys),True,Pathogenic,"criteria provided, single submitter",Q,223.0,K,P/LP,True,TM5,True
+PSEN1,1025497,VCV001025497,NM_000021.4(PSEN1):c.566A>G (p.Tyr189Cys),True,Likely benign,"criteria provided, single submitter",Y,189.0,C,B/LB,True,TM3,True
+PSEN1,1025321,VCV001025321,NM_000021.4(PSEN1):c.809T>C (p.Met270Thr),True,Uncertain significance,"criteria provided, single submitter",M,270.0,T,VUS,True,TM6,True
+PSEN1,1024446,VCV001024446,NM_000021.4(PSEN1):c.1240A>G (p.Ile414Val),True,Uncertain significance,"criteria provided, single submitter",I,414.0,V,VUS,True,TM8,True
+PSEN1,1016327,VCV001016327,NM_000021.4(PSEN1):c.481G>A (p.Val161Ile),True,Uncertain significance,"criteria provided, multiple submitters, no conflicts",V,161.0,I,VUS,True,Cytoplasmic,False
+PSEN1,1000259,VCV001000259,NM_000021.4(PSEN1):c.178C>T (p.Arg60Trp),True,Uncertain significance,"criteria provided, single submitter",R,60.0,W,VUS,True,Cytoplasmic,False
+PSEN1,995217,VCV000995217,NM_000021.4(PSEN1):c.745A>C (p.Ile249Leu),True,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",I,249.0,L,P/LP,True,TM6,True
+PSEN1,995216,VCV000995216,NM_000021.4(PSEN1):c.1309A>G (p.Ile437Val),True,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",I,437.0,V,Conflicting,True,TM9,True
+PSEN1,992565,VCV000992565,NM_000021.4(PSEN1):c.799C>A (p.Pro267Thr),True,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",P,267.0,T,P/LP,True,TM6,True
+PSEN1,982376,VCV000982376,NM_000021.4(PSEN1):c.263C>G (p.Pro88Arg),True,Pathogenic,"criteria provided, single submitter",P,88.0,R,P/LP,True,TM1,True
+PSEN1,965986,VCV000965986,NM_000021.4(PSEN1):c.1034A>G (p.Asp345Gly),True,Uncertain significance,"criteria provided, single submitter",D,345.0,G,VUS,True,Cytoplasmic,False
+PSEN1,957406,VCV000957406,NM_000021.4(PSEN1):c.308T>G (p.Val103Gly),True,Likely pathogenic,"criteria provided, single submitter",V,103.0,G,P/LP,True,TM1,True
+PSEN1,938776,VCV000938776,NM_000021.4(PSEN1):c.262C>A (p.Pro88Thr),True,Uncertain significance,"criteria provided, single submitter",P,88.0,T,VUS,True,TM1,True
+PSEN1,887369,VCV000887369,NM_000021.4(PSEN1):c.125G>A (p.Arg42Gln),True,Uncertain significance,"criteria provided, multiple submitters, no conflicts",R,42.0,Q,VUS,True,Cytoplasmic,False
+PSEN1,887368,VCV000887368,NM_000021.4(PSEN1):c.80G>A (p.Arg27His),True,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",R,27.0,H,Conflicting,True,Cytoplasmic,False
+PSEN1,872051,VCV000872051,NM_000021.4(PSEN1):c.1133G>A (p.Gly378Glu),True,Pathogenic,"criteria provided, multiple submitters, no conflicts",G,378.0,E,P/LP,True,Cytoplasmic,False
+PSEN1,872050,VCV000872050,NM_000021.4(PSEN1):c.494G>T (p.Trp165Leu),True,Likely pathogenic,"criteria provided, single submitter",W,165.0,L,P/LP,True,Cytoplasmic,False
+PSEN1,872049,VCV000872049,NM_000021.4(PSEN1):c.263C>T (p.Pro88Leu),True,Pathogenic,"criteria provided, single submitter",P,88.0,L,P/LP,True,TM1,True
+PSEN1,870539,VCV000870539,NM_000021.4(PSEN1):c.103C>T (p.Arg35Trp),True,Uncertain significance,no assertion criteria provided,R,35.0,W,VUS,True,Cytoplasmic,False
+PSEN1,863349,VCV000863349,NM_000021.4(PSEN1):c.485T>G (p.Ile162Ser),True,Uncertain significance,"criteria provided, multiple submitters, no conflicts",I,162.0,S,VUS,True,Cytoplasmic,False
+PSEN1,861139,VCV000861139,NM_000021.4(PSEN1):c.475T>C (p.Tyr159His),True,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",Y,159.0,H,Conflicting,True,Cytoplasmic,False
+PSEN1,853657,VCV000853657,NM_000021.4(PSEN1):c.1319C>A (p.Thr440Asn),True,Uncertain significance,"criteria provided, single submitter",T,440.0,N,VUS,True,TM9,True
+PSEN1,845851,VCV000845851,NM_000021.4(PSEN1):c.1254G>C (p.Leu418Phe),True,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",L,418.0,F,P/LP,True,TM8,True
+PSEN1,844411,VCV000844411,NM_000021.4(PSEN1):c.509C>A (p.Ser170Tyr),True,Uncertain significance,"criteria provided, single submitter",S,170.0,Y,VUS,True,TM3,True
+PSEN1,841495,VCV000841495,NM_000021.4(PSEN1):c.269C>G (p.Thr90Ser),True,Uncertain significance,"criteria provided, single submitter",T,90.0,S,VUS,True,TM1,True
+PSEN1,807473,VCV000807473,NM_000021.4(PSEN1):c.617G>A (p.Gly206Asp),True,Pathogenic,"criteria provided, multiple submitters, no conflicts",G,206.0,D,P/LP,True,TM4,True
+PSEN1,807140,VCV000807140,NM_000021.4(PSEN1):c.1303C>G (p.Leu435Val),True,Likely pathogenic,"criteria provided, single submitter",L,435.0,V,P/LP,True,TM9,True
+PSEN1,805252,VCV000805252,NM_000021.4(PSEN1):c.715A>G (p.Lys239Glu),True,Uncertain significance,"criteria provided, single submitter",K,239.0,E,VUS,True,TM5,True
+PSEN1,805251,VCV000805251,NM_000021.4(PSEN1):c.1158C>A (p.Phe386Leu),True,Uncertain significance,"criteria provided, single submitter",F,386.0,L,VUS,True,TM7,True
+PSEN1,692235,VCV000692235,NM_000021.4(PSEN1):c.257T>G (p.Phe86Cys),True,Likely pathogenic,"criteria provided, single submitter",F,86.0,C,P/LP,True,TM1,True
+PSEN1,691947,VCV000691947,NM_000021.4(PSEN1):c.781G>A (p.Val261Ile),True,Pathogenic,"criteria provided, multiple submitters, no conflicts",V,261.0,I,P/LP,True,TM6,True
+PSEN1,665345,VCV000665345,NM_000021.4(PSEN1):c.401T>G (p.Leu134Arg),True,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",L,134.0,R,Conflicting,True,TM2,True
+PSEN1,663536,VCV000663536,NM_000021.4(PSEN1):c.626G>A (p.Gly209Glu),True,Pathogenic,"criteria provided, single submitter",G,209.0,E,P/LP,True,TM4,True
+PSEN1,659639,VCV000659639,NM_000021.4(PSEN1):c.347C>A (p.Thr116Asn),True,Pathogenic,"criteria provided, multiple submitters, no conflicts",T,116.0,N,P/LP,True,Lumenal,False
+PSEN1,657317,VCV000657317,NM_000021.4(PSEN1):c.622G>T (p.Val208Leu),True,Uncertain significance,"criteria provided, single submitter",V,208.0,L,VUS,True,TM4,True
+PSEN1,650645,VCV000650645,NM_000021.4(PSEN1):c.1369A>G (p.Met457Val),True,Uncertain significance,"criteria provided, single submitter",M,457.0,V,VUS,True,Lumenal,False
+PSEN1,648949,VCV000648949,NM_000021.4(PSEN1):c.659G>A (p.Arg220Gln),True,Uncertain significance,"criteria provided, multiple submitters, no conflicts",R,220.0,Q,VUS,True,Cytoplasmic,False
+PSEN1,645304,VCV000645304,NM_000021.4(PSEN1):c.907C>G (p.Pro303Ala),True,Uncertain significance,"criteria provided, single submitter",P,303.0,A,VUS,True,Cytoplasmic,False
+PSEN1,643888,VCV000643888,NM_000021.4(PSEN1):c.1078G>A (p.Ala360Thr),True,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",A,360.0,T,Conflicting,True,Cytoplasmic,False
+PSEN1,638260,VCV000638260,NM_000021.4(PSEN1):c.1270C>G (p.Leu424Val),True,Likely pathogenic,"criteria provided, multiple submitters, no conflicts",L,424.0,V,P/LP,True,TM8,True
+PSEN1,635001,VCV000635001,NM_000021.4(PSEN1):c.551A>G (p.Glu184Gly),True,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",E,184.0,G,Conflicting,True,TM3,True
+PSEN1,625849,VCV000625849,NM_000021.4(PSEN1):c.356C>T (p.Thr119Ile),True,Likely pathogenic,"criteria provided, multiple submitters, no conflicts",T,119.0,I,P/LP,True,Lumenal,False
+PSEN1,599628,VCV000599628,NM_000021.4(PSEN1):c.1177G>T (p.Val393Phe),True,Likely pathogenic,"criteria provided, single submitter",V,393.0,F,P/LP,True,TM7,True
+PSEN1,599627,VCV000599627,NM_000021.4(PSEN1):c.424G>A (p.Val142Ile),True,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",V,142.0,I,Conflicting,True,TM2,True
+PSEN1,599626,VCV000599626,NM_000021.4(PSEN1):c.364A>G (p.Thr122Ala),True,Likely pathogenic,"criteria provided, single submitter",T,122.0,A,P/LP,True,Lumenal,False
+PSEN1,599625,VCV000599625,NM_000021.4(PSEN1):c.1297C>T (p.Pro433Ser),True,Likely pathogenic,"criteria provided, single submitter",P,433.0,S,P/LP,True,TM9,True
+PSEN1,599623,VCV000599623,NM_000021.4(PSEN1):c.665A>C (p.Gln222Pro),True,Likely pathogenic,"criteria provided, single submitter",Q,222.0,P,P/LP,True,TM5,True
+PSEN1,599621,VCV000599621,NM_000021.4(PSEN1):c.409G>A (p.Ala137Thr),True,Likely pathogenic,"criteria provided, single submitter",A,137.0,T,P/LP,True,TM2,True
+PSEN1,586386,VCV000586386,NM_000021.4(PSEN1):c.635C>A (p.Ser212Tyr),True,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",S,212.0,Y,P/LP,True,TM4,True
+PSEN1,586385,VCV000586385,NM_000021.4(PSEN1):c.525C>G (p.Phe175Leu),True,Uncertain significance,"criteria provided, multiple submitters, no conflicts",F,175.0,L,VUS,True,TM3,True
+PSEN1,586384,VCV000586384,NM_000021.4(PSEN1):c.389T>C (p.Leu130Pro),True,Uncertain significance,"criteria provided, single submitter",L,130.0,P,VUS,True,Lumenal,False
+PSEN1,586382,VCV000586382,NM_000021.4(PSEN1):c.1141C>A (p.Leu381Ile),True,Uncertain significance,"criteria provided, single submitter",L,381.0,I,VUS,True,TM7,True
+PSEN1,574947,VCV000574947,NM_000021.4(PSEN1):c.1148T>G (p.Leu383Trp),True,Uncertain significance,"criteria provided, single submitter",L,383.0,W,VUS,True,TM7,True
+PSEN1,500184,VCV000500184,NM_000021.4(PSEN1):c.491C>T (p.Ala164Val),True,Uncertain significance,"criteria provided, single submitter",A,164.0,V,VUS,True,Cytoplasmic,False
+PSEN1,448147,VCV000448147,NM_000021.4(PSEN1):c.823G>C (p.Ala275Pro),True,Uncertain significance,"criteria provided, single submitter",A,275.0,P,VUS,True,Cytoplasmic,False
+PSEN1,448146,VCV000448146,NM_000021.4(PSEN1):c.799C>G (p.Pro267Ala),True,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",P,267.0,A,Conflicting,True,TM6,True
+PSEN1,448145,VCV000448145,NM_000021.4(PSEN1):c.714C>G (p.Ile238Met),True,Likely pathogenic,"criteria provided, single submitter",I,238.0,M,P/LP,True,TM5,True
+PSEN1,448144,VCV000448144,NM_000021.4(PSEN1):c.689G>A (p.Ser230Asn),True,Uncertain significance,"criteria provided, single submitter",S,230.0,N,VUS,True,TM5,True
+PSEN1,448143,VCV000448143,NM_000021.4(PSEN1):c.403A>T (p.Asn135Tyr),True,Likely pathogenic,"criteria provided, single submitter",N,135.0,Y,P/LP,True,TM2,True
+PSEN1,448142,VCV000448142,NM_000021.4(PSEN1):c.1073G>C (p.Arg358Pro),True,Uncertain significance,"criteria provided, multiple submitters, no conflicts",R,358.0,P,VUS,True,Cytoplasmic,False
+PSEN1,425049,VCV000425049,NM_000021.4(PSEN1):c.1357G>A (p.Val453Ile),True,Uncertain significance,"criteria provided, single submitter",V,453.0,I,VUS,True,TM9,True
+PSEN1,425048,VCV000425048,NM_000021.4(PSEN1):c.643T>C (p.Trp215Arg),True,Uncertain significance,"criteria provided, single submitter",W,215.0,R,VUS,True,TM4,True
+PSEN1,374134,VCV000374134,NM_000021.4(PSEN1):c.314T>G (p.Phe105Cys),True,Pathogenic,"criteria provided, single submitter",F,105.0,C,P/LP,True,Lumenal,False
+PSEN1,313945,VCV000313945,NM_000021.4(PSEN1):c.79C>T (p.Arg27Cys),True,Uncertain significance,"criteria provided, multiple submitters, no conflicts",R,27.0,C,VUS,True,Cytoplasmic,False
+PSEN1,192193,VCV000192193,NM_000021.4(PSEN1):c.782T>G (p.Val261Gly),True,Benign,"criteria provided, single submitter",V,261.0,G,B/LB,True,TM6,True
+PSEN1,191767,VCV000191767,NM_000021.4(PSEN1):c.322C>T (p.Arg108Trp),True,Uncertain significance,"criteria provided, multiple submitters, no conflicts",R,108.0,W,VUS,True,Lumenal,False
+PSEN1,120170,VCV000120170,NM_000021.4(PSEN1):c.1141C>T (p.Leu381Phe),True,Likely pathogenic,"criteria provided, multiple submitters, no conflicts",L,381.0,F,P/LP,True,TM7,True
+PSEN1,98116,VCV000098116,NM_000021.4(PSEN1):c.1315A>G (p.Ile439Val),True,Uncertain significance,"criteria provided, single submitter",I,439.0,V,VUS,True,TM9,True
+PSEN1,98115,VCV000098115,NM_000021.4(PSEN1):c.1306C>T (p.Pro436Ser),True,Likely pathogenic,"criteria provided, single submitter",P,436.0,S,P/LP,True,TM9,True
+PSEN1,98114,VCV000098114,NM_000021.4(PSEN1):c.1303C>T (p.Leu435Phe),True,not provided,no classification provided,L,435.0,F,Other/none,True,TM9,True
+PSEN1,98113,VCV000098113,NM_000021.4(PSEN1):c.1292C>T (p.Ala431Val),True,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",A,431.0,V,Conflicting,True,Cytoplasmic,False
+PSEN1,98112,VCV000098112,NM_000021.4(PSEN1):c.1271T>G (p.Leu424Arg),True,Pathogenic,"criteria provided, single submitter",L,424.0,R,P/LP,True,TM8,True
+PSEN1,98111,VCV000098111,NM_000021.4(PSEN1):c.1259T>G (p.Leu420Arg),True,not provided,no classification provided,L,420.0,R,Other/none,True,TM8,True
+PSEN1,98110,VCV000098110,NM_000021.4(PSEN1):c.1254G>T (p.Leu418Phe),True,not provided,no classification provided,L,418.0,F,Other/none,True,TM8,True
+PSEN1,98109,VCV000098109,NM_000021.4(PSEN1):c.1225G>A (p.Ala409Thr),True,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",A,409.0,T,Conflicting,True,TM8,True
+PSEN1,98108,VCV000098108,NM_000021.4(PSEN1):c.1214A>G (p.Asn405Ser),True,not provided,no classification provided,N,405.0,S,Other/none,True,Lumenal,False
+PSEN1,98107,VCV000098107,NM_000021.4(PSEN1):c.1181G>T (p.Gly394Val),True,Pathogenic,"criteria provided, single submitter",G,394.0,V,P/LP,True,TM7,True
+PSEN1,98106,VCV000098106,NM_000021.4(PSEN1):c.1174C>G (p.Leu392Val),True,Pathogenic,"criteria provided, multiple submitters, no conflicts",L,392.0,V,P/LP,True,TM7,True
+PSEN1,98105,VCV000098105,NM_000021.4(PSEN1):c.1171G>T (p.Val391Phe),True,not provided,no classification provided,V,391.0,F,Other/none,True,TM7,True
+PSEN1,98104,VCV000098104,NM_000021.4(PSEN1):c.1169G>T (p.Ser390Ile),True,not provided,no classification provided,S,390.0,I,Other/none,True,TM7,True
+PSEN1,98103,VCV000098103,NM_000021.4(PSEN1):c.1157T>C (p.Phe386Ser),True,not provided,no classification provided,F,386.0,S,Other/none,True,TM7,True
+PSEN1,98102,VCV000098102,NM_000021.4(PSEN1):c.1151G>C (p.Gly384Ala),True,Pathogenic,no assertion criteria provided,G,384.0,A,P/LP,True,TM7,True
+PSEN1,98101,VCV000098101,NM_000021.4(PSEN1):c.1141C>G (p.Leu381Val),True,Pathogenic,"criteria provided, single submitter",L,381.0,V,P/LP,True,TM7,True
+PSEN1,98100,VCV000098100,NM_000021.4(PSEN1):c.1133G>T (p.Gly378Val),True,Likely pathogenic,"criteria provided, single submitter",G,378.0,V,P/LP,True,Cytoplasmic,False
+PSEN1,98099,VCV000098099,NM_000021.4(PSEN1):c.1130G>T (p.Arg377Met),True,not provided,no classification provided,R,377.0,M,Other/none,True,Cytoplasmic,False
+PSEN1,98098,VCV000098098,NM_000021.4(PSEN1):c.1094C>A (p.Ser365Tyr),True,not provided,no classification provided,S,365.0,Y,Other/none,True,Cytoplasmic,False
+PSEN1,98097,VCV000098097,NM_000021.4(PSEN1):c.1073G>A (p.Arg358Gln),True,not provided,no classification provided,R,358.0,Q,Other/none,True,Cytoplasmic,False
+PSEN1,98096,VCV000098096,NM_000021.4(PSEN1):c.1061C>T (p.Thr354Ile),True,not provided,no classification provided,T,354.0,I,Other/none,True,Cytoplasmic,False
+PSEN1,98094,VCV000098094,NM_000021.4(PSEN1):c.953A>G (p.Glu318Gly),True,Benign/Likely benign,"criteria provided, multiple submitters, no conflicts",E,318.0,G,B/LB,True,Cytoplasmic,False
+PSEN1,98093,VCV000098093,NM_000021.4(PSEN1):c.871A>C (p.Thr291Pro),True,Likely pathogenic,"criteria provided, single submitter",T,291.0,P,P/LP,True,Cytoplasmic,False
+PSEN1,98091,VCV000098091,NM_000021.4(PSEN1):c.854C>T (p.Ala285Val),True,Pathogenic,"criteria provided, multiple submitters, no conflicts",A,285.0,V,P/LP,True,Cytoplasmic,False
+PSEN1,98090,VCV000098090,NM_000021.4(PSEN1):c.851C>T (p.Pro284Leu),True,not provided,no classification provided,P,284.0,L,Other/none,True,Cytoplasmic,False
+PSEN1,98089,VCV000098089,NM_000021.4(PSEN1):c.850C>T (p.Pro284Ser),True,not provided,no classification provided,P,284.0,S,Other/none,True,Cytoplasmic,False
+PSEN1,98088,VCV000098088,NM_000021.4(PSEN1):c.845T>G (p.Leu282Arg),True,not provided,no classification provided,L,282.0,R,Other/none,True,Cytoplasmic,False
+PSEN1,98087,VCV000098087,NM_000021.4(PSEN1):c.844C>G (p.Leu282Val),True,not provided,no classification provided,L,282.0,V,Other/none,True,Cytoplasmic,False
+PSEN1,98086,VCV000098086,NM_000021.4(PSEN1):c.834A>C (p.Arg278Ser),True,not provided,no classification provided,R,278.0,S,Other/none,True,Cytoplasmic,False
+PSEN1,98085,VCV000098085,NM_000021.4(PSEN1):c.821C>G (p.Thr274Arg),True,Uncertain significance,"criteria provided, single submitter",T,274.0,R,VUS,True,Cytoplasmic,False
+PSEN1,98084,VCV000098084,NM_000021.4(PSEN1):c.818A>C (p.Glu273Ala),True,not provided,no classification provided,E,273.0,A,Other/none,True,Cytoplasmic,False
+PSEN1,98083,VCV000098083,NM_000021.4(PSEN1):c.815T>C (p.Val272Ala),True,not provided,no classification provided,V,272.0,A,Other/none,True,TM6,True
+PSEN1,98082,VCV000098082,NM_000021.4(PSEN1):c.805C>G (p.Arg269Gly),True,not provided,no classification provided,R,269.0,G,Other/none,True,TM6,True
+PSEN1,98081,VCV000098081,NM_000021.4(PSEN1):c.800C>T (p.Pro267Leu),True,Likely pathogenic,"criteria provided, multiple submitters, no conflicts",P,267.0,L,P/LP,True,TM6,True
+PSEN1,98080,VCV000098080,NM_000021.4(PSEN1):c.791C>T (p.Pro264Leu),True,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",P,264.0,L,P/LP,True,TM6,True
+PSEN1,98079,VCV000098079,NM_000021.4(PSEN1):c.788G>T (p.Cys263Phe),True,Pathogenic,"criteria provided, single submitter",C,263.0,F,P/LP,True,TM6,True
+PSEN1,98078,VCV000098078,NM_000021.4(PSEN1):c.787T>C (p.Cys263Arg),True,not provided,no classification provided,C,263.0,R,Other/none,True,TM6,True
+PSEN1,98077,VCV000098077,NM_000021.4(PSEN1):c.786G>C (p.Leu262Phe),True,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",L,262.0,F,P/LP,True,TM6,True
+PSEN1,98076,VCV000098076,NM_000021.4(PSEN1):c.781G>T (p.Val261Phe),True,not provided,no classification provided,V,261.0,F,Other/none,True,TM6,True
+PSEN1,98075,VCV000098075,NM_000021.4(PSEN1):c.779C>T (p.Ala260Val),True,Pathogenic,"criteria provided, single submitter",A,260.0,V,P/LP,True,TM6,True
+PSEN1,98074,VCV000098074,NM_000021.4(PSEN1):c.748T>G (p.Leu250Val),True,not provided,no classification provided,L,250.0,V,Other/none,True,TM6,True
+PSEN1,98073,VCV000098073,NM_000021.4(PSEN1):c.733A>C (p.Thr245Pro),True,not provided,no classification provided,T,245.0,P,Other/none,True,Lumenal,False
+PSEN1,98072,VCV000098072,NM_000021.4(PSEN1):c.709T>C (p.Phe237Leu),True,Likely pathogenic,"criteria provided, single submitter",F,237.0,L,P/LP,True,TM5,True
+PSEN1,98071,VCV000098071,NM_000021.4(PSEN1):c.704T>C (p.Leu235Pro),True,not provided,no classification provided,L,235.0,P,Other/none,True,TM5,True
+PSEN1,98070,VCV000098070,NM_000021.4(PSEN1):c.703C>G (p.Leu235Val),True,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",L,235.0,V,Conflicting,True,TM5,True
+PSEN1,98069,VCV000098069,NM_000021.4(PSEN1):c.699G>C (p.Met233Ile),True,not provided,no classification provided,M,233.0,I,Other/none,True,TM5,True
+PSEN1,98068,VCV000098068,NM_000021.4(PSEN1):c.698T>C (p.Met233Thr),True,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",M,233.0,T,P/LP,True,TM5,True
+PSEN1,98067,VCV000098067,NM_000021.4(PSEN1):c.697A>T (p.Met233Leu),True,not provided,no classification provided,M,233.0,L,Other/none,True,TM5,True
+PSEN1,98066,VCV000098066,NM_000021.4(PSEN1):c.692C>T (p.Ala231Val),True,not provided,no classification provided,A,231.0,V,Other/none,True,TM5,True
+PSEN1,98065,VCV000098065,NM_000021.4(PSEN1):c.691G>A (p.Ala231Thr),True,Likely pathogenic,"criteria provided, multiple submitters, no conflicts",A,231.0,T,P/LP,True,TM5,True
+PSEN1,98064,VCV000098064,NM_000021.4(PSEN1):c.685A>T (p.Ile229Phe),True,not provided,no classification provided,I,229.0,F,Other/none,True,TM5,True
+PSEN1,98063,VCV000098063,NM_000021.4(PSEN1):c.677T>G (p.Leu226Arg),True,not provided,no classification provided,L,226.0,R,Other/none,True,TM5,True
+PSEN1,98062,VCV000098062,NM_000021.4(PSEN1):c.676C>T (p.Leu226Phe),True,not provided,no classification provided,L,226.0,F,Other/none,True,TM5,True
+PSEN1,98061,VCV000098061,NM_000021.4(PSEN1):c.666G>C (p.Gln222His),True,not provided,no classification provided,Q,222.0,H,Other/none,True,TM5,True
+PSEN1,98060,VCV000098060,NM_000021.4(PSEN1):c.665A>G (p.Gln222Arg),True,not provided,no classification provided,Q,222.0,R,Other/none,True,TM5,True
+PSEN1,98059,VCV000098059,NM_000021.4(PSEN1):c.656T>C (p.Leu219Pro),True,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",L,219.0,P,P/LP,True,Cytoplasmic,False
+PSEN1,98058,VCV000098058,NM_000021.4(PSEN1):c.655C>T (p.Leu219Phe),True,not provided,no classification provided,L,219.0,F,Other/none,True,Cytoplasmic,False
+PSEN1,98057,VCV000098057,NM_000021.4(PSEN1):c.650G>A (p.Gly217Asp),True,not provided,no classification provided,G,217.0,D,Other/none,True,Cytoplasmic,False
+PSEN1,98056,VCV000098056,NM_000021.4(PSEN1):c.640C>T (p.His214Tyr),True,not provided,no classification provided,H,214.0,Y,Other/none,True,TM4,True
+PSEN1,98055,VCV000098055,NM_000021.4(PSEN1):c.638T>C (p.Ile213Thr),True,Likely pathogenic,"criteria provided, single submitter",I,213.0,T,P/LP,True,TM4,True
+PSEN1,98054,VCV000098054,NM_000021.4(PSEN1):c.637A>T (p.Ile213Phe),True,not provided,no classification provided,I,213.0,F,Other/none,True,TM4,True
+PSEN1,98053,VCV000098053,NM_000021.4(PSEN1):c.626G>T (p.Gly209Val),True,Pathogenic,"criteria provided, single submitter",G,209.0,V,P/LP,True,TM4,True
+PSEN1,98052,VCV000098052,NM_000021.4(PSEN1):c.625G>A (p.Gly209Arg),True,not provided,no classification provided,G,209.0,R,Other/none,True,TM4,True
+PSEN1,98051,VCV000098051,NM_000021.4(PSEN1):c.617G>T (p.Gly206Val),True,Pathogenic,"criteria provided, multiple submitters, no conflicts",G,206.0,V,P/LP,True,TM4,True
+PSEN1,98050,VCV000098050,NM_000021.4(PSEN1):c.616G>A (p.Gly206Ser),True,not provided,no classification provided,G,206.0,S,Other/none,True,TM4,True
+PSEN1,98049,VCV000098049,NM_000021.4(PSEN1):c.552A>C (p.Glu184Asp),True,Pathogenic,"criteria provided, single submitter",E,184.0,D,P/LP,True,TM3,True
+PSEN1,98048,VCV000098048,NM_000021.4(PSEN1):c.532T>C (p.Ser178Pro),True,Uncertain significance,"criteria provided, single submitter",S,178.0,P,VUS,True,TM3,True
+PSEN1,98047,VCV000098047,NM_000021.4(PSEN1):c.530T>C (p.Phe177Ser),True,Pathogenic,"criteria provided, multiple submitters, no conflicts",F,177.0,S,P/LP,True,TM3,True
+PSEN1,98046,VCV000098046,NM_000021.4(PSEN1):c.529T>C (p.Phe177Leu),True,not provided,no classification provided,F,177.0,L,Other/none,True,TM3,True
+PSEN1,98045,VCV000098045,NM_000021.4(PSEN1):c.524T>C (p.Phe175Ser),True,not provided,no classification provided,F,175.0,S,Other/none,True,TM3,True
+PSEN1,98044,VCV000098044,NM_000021.4(PSEN1):c.521T>G (p.Leu174Arg),True,not provided,no classification provided,L,174.0,R,Other/none,True,TM3,True
+PSEN1,98043,VCV000098043,NM_000021.4(PSEN1):c.518T>G (p.Leu173Trp),True,not provided,no classification provided,L,173.0,W,Other/none,True,TM3,True
+PSEN1,98042,VCV000098042,NM_000021.4(PSEN1):c.512T>C (p.Leu171Pro),True,Pathogenic,"criteria provided, single submitter",L,171.0,P,P/LP,True,TM3,True
+PSEN1,98041,VCV000098041,NM_000021.4(PSEN1):c.506C>T (p.Ser169Leu),True,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",S,169.0,L,P/LP,True,TM3,True
+PSEN1,98040,VCV000098040,NM_000021.4(PSEN1):c.505T>C (p.Ser169Pro),True,Likely pathogenic,"criteria provided, single submitter",S,169.0,P,P/LP,True,TM3,True
+PSEN1,98038,VCV000098038,NM_000021.4(PSEN1):c.497T>G (p.Leu166Arg),True,Likely pathogenic,"criteria provided, single submitter",L,166.0,R,P/LP,True,Cytoplasmic,False
+PSEN1,98036,VCV000098036,NM_000021.4(PSEN1):c.495G>C (p.Trp165Cys),True,not provided,no classification provided,W,165.0,C,Other/none,True,Cytoplasmic,False
+PSEN1,98035,VCV000098035,NM_000021.4(PSEN1):c.493T>G (p.Trp165Gly),True,not provided,no classification provided,W,165.0,G,Other/none,True,Cytoplasmic,False
+PSEN1,98033,VCV000098033,NM_000021.4(PSEN1):c.461A>G (p.Tyr154Cys),True,Pathogenic,no assertion criteria provided,Y,154.0,C,P/LP,True,Cytoplasmic,False
+PSEN1,98032,VCV000098032,NM_000021.4(PSEN1):c.460T>A (p.Tyr154Asn),True,not provided,no classification provided,Y,154.0,N,Other/none,True,Cytoplasmic,False
+PSEN1,98031,VCV000098031,NM_000021.4(PSEN1):c.457C>G (p.Leu153Val),True,not provided,no classification provided,L,153.0,V,Other/none,True,TM2,True
+PSEN1,98030,VCV000098030,NM_000021.4(PSEN1):c.440C>T (p.Thr147Ile),True,not provided,no classification provided,T,147.0,I,Other/none,True,TM2,True
+PSEN1,98029,VCV000098029,NM_000021.4(PSEN1):c.438G>T (p.Met146Ile),True,Pathogenic,"criteria provided, multiple submitters, no conflicts",M,146.0,I,P/LP,True,TM2,True
+PSEN1,98028,VCV000098028,NM_000021.4(PSEN1):c.436A>T (p.Met146Leu),True,Pathogenic,"criteria provided, single submitter",M,146.0,L,P/LP,True,TM2,True
+PSEN1,98027,VCV000098027,NM_000021.4(PSEN1):c.429T>G (p.Ile143Met),True,not provided,no classification provided,I,143.0,M,Other/none,True,TM2,True
+PSEN1,98026,VCV000098026,NM_000021.4(PSEN1):c.428T>C (p.Ile143Thr),True,Pathogenic,"criteria provided, multiple submitters, no conflicts",I,143.0,T,P/LP,True,TM2,True
+PSEN1,98025,VCV000098025,NM_000021.4(PSEN1):c.427A>T (p.Ile143Phe),True,not provided,no classification provided,I,143.0,F,Other/none,True,TM2,True
+PSEN1,98024,VCV000098024,NM_000021.4(PSEN1):c.417G>A (p.Met139Ile),True,not provided,no classification provided,M,139.0,I,Other/none,True,TM2,True
+PSEN1,98023,VCV000098023,NM_000021.4(PSEN1):c.416T>C (p.Met139Thr),True,Pathogenic,"criteria provided, multiple submitters, no conflicts",M,139.0,T,P/LP,True,TM2,True
+PSEN1,98022,VCV000098022,NM_000021.4(PSEN1):c.404A>G (p.Asn135Ser),True,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",N,135.0,S,P/LP,True,TM2,True
+PSEN1,98021,VCV000098021,NM_000021.4(PSEN1):c.403A>G (p.Asn135Asp),True,Likely pathogenic,"criteria provided, single submitter",N,135.0,D,P/LP,True,TM2,True
+PSEN1,98020,VCV000098020,NM_000021.4(PSEN1):c.367G>A (p.Glu123Lys),True,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",E,123.0,K,Conflicting,True,Lumenal,False
+PSEN1,98019,VCV000098019,NM_000021.4(PSEN1):c.358G>A (p.Glu120Lys),True,Likely pathogenic,"criteria provided, single submitter",E,120.0,K,P/LP,True,Lumenal,False
+PSEN1,98018,VCV000098018,NM_000021.4(PSEN1):c.350C>T (p.Pro117Leu),True,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",P,117.0,L,P/LP,True,Lumenal,False
+PSEN1,98017,VCV000098017,NM_000021.4(PSEN1):c.349C>T (p.Pro117Ser),True,Pathogenic,"criteria provided, single submitter",P,117.0,S,P/LP,True,Lumenal,False
+PSEN1,98016,VCV000098016,NM_000021.4(PSEN1):c.347C>T (p.Thr116Ile),True,Pathogenic,"criteria provided, single submitter",T,116.0,I,P/LP,True,Lumenal,False
+PSEN1,98015,VCV000098015,NM_000021.4(PSEN1):c.344A>G (p.Tyr115Cys),True,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",Y,115.0,C,P/LP,True,Lumenal,False
+PSEN1,98014,VCV000098014,NM_000021.4(PSEN1):c.343T>G (p.Tyr115Asp),True,not provided,no classification provided,Y,115.0,D,Other/none,True,Lumenal,False
+PSEN1,98012,VCV000098012,NM_000021.4(PSEN1):c.315T>G (p.Phe105Leu),True,not provided,no classification provided,F,105.0,L,Other/none,True,Lumenal,False
+PSEN1,98011,VCV000098011,NM_000021.4(PSEN1):c.313T>A (p.Phe105Ile),True,not provided,no classification provided,F,105.0,I,Other/none,True,Lumenal,False
+PSEN1,98010,VCV000098010,NM_000021.4(PSEN1):c.289G>T (p.Val97Leu),True,not provided,no classification provided,V,97.0,L,Other/none,True,TM1,True
+PSEN1,98009,VCV000098009,NM_000021.4(PSEN1):c.286G>T (p.Val96Phe),True,not provided,no classification provided,V,96.0,F,Other/none,True,TM1,True
+PSEN1,98008,VCV000098008,NM_000021.4(PSEN1):c.280G>A (p.Val94Met),True,Uncertain significance,"criteria provided, single submitter",V,94.0,M,VUS,True,TM1,True
+PSEN1,98005,VCV000098005,NM_000021.4(PSEN1):c.244G>C (p.Val82Leu),True,not provided,no classification provided,V,82.0,L,Other/none,True,Cytoplasmic,False
+PSEN1,98004,VCV000098004,NM_000021.4(PSEN1):c.104G>A (p.Arg35Gln),True,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",R,35.0,Q,Conflicting,True,Cytoplasmic,False
+PSEN1,38297,VCV000038297,NM_000021.4(PSEN1):c.806G>A (p.Arg269His),True,Pathogenic,"criteria provided, multiple submitters, no conflicts",R,269.0,H,P/LP,True,TM6,True
+PSEN1,21029,VCV000021029,NM_000021.4(PSEN1):c.767A>C (p.Tyr256Ser),True,not provided,no classification provided,Y,256.0,S,Other/none,True,TM6,True
+PSEN1,21028,VCV000021028,NM_000021.4(PSEN1):c.697A>G (p.Met233Val),True,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",M,233.0,V,P/LP,True,TM5,True
+PSEN1,21027,VCV000021027,NM_000021.4(PSEN1):c.265G>T (p.Val89Leu),True,not provided,no classification provided,V,89.0,L,Other/none,True,TM1,True
+PSEN1,21026,VCV000021026,NM_000021.4(PSEN1):c.1175T>C (p.Leu392Pro),True,Pathogenic,"criteria provided, single submitter",L,392.0,P,P/LP,True,TM7,True
+PSEN1,18159,VCV000018159,NM_000021.4(PSEN1):c.649G>C (p.Gly217Arg),True,Likely pathogenic,"criteria provided, multiple submitters, no conflicts",G,217.0,R,P/LP,True,Cytoplasmic,False
+PSEN1,18158,VCV000018158,NM_000021.4(PSEN1):c.509C>T (p.Ser170Phe),True,Pathogenic,no assertion criteria provided,S,170.0,F,P/LP,True,TM3,True
+PSEN1,18157,VCV000018157,NM_000021.4(PSEN1):c.236C>T (p.Ala79Val),True,Pathogenic,"criteria provided, multiple submitters, no conflicts",A,79.0,V,P/LP,True,Cytoplasmic,False
+PSEN1,18156,VCV000018156,NM_000021.4(PSEN1):c.998A>G (p.Asp333Gly),True,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",D,333.0,G,Conflicting,True,Cytoplasmic,False
+PSEN1,18155,VCV000018155,NM_000021.4(PSEN1):c.1292C>A (p.Ala431Glu),True,Pathogenic,"criteria provided, multiple submitters, no conflicts",A,431.0,E,P/LP,True,Cytoplasmic,False
+PSEN1,18153,VCV000018153,NM_000021.4(PSEN1):c.254T>C (p.Leu85Pro),True,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",L,85.0,P,P/LP,True,TM1,True
+PSEN1,18152,VCV000018152,NM_000021.4(PSEN1):c.833G>T (p.Arg278Ile),True,Pathogenic,"criteria provided, single submitter",R,278.0,I,P/LP,True,Cytoplasmic,False
+PSEN1,18150,VCV000018150,NM_000021.4(PSEN1):c.1307C>A (p.Pro436Gln),True,Pathogenic,no assertion criteria provided,P,436.0,Q,P/LP,True,TM9,True
+PSEN1,18149,VCV000018149,NM_000021.4(PSEN1):c.548G>T (p.Gly183Val),True,Pathogenic,no assertion criteria provided,G,183.0,V,P/LP,True,TM3,True
+PSEN1,18148,VCV000018148,NM_000021.4(PSEN1):c.811C>G (p.Leu271Val),True,Pathogenic,"criteria provided, multiple submitters, no conflicts",L,271.0,V,P/LP,True,TM6,True
+PSEN1,18147,VCV000018147,NM_000021.4(PSEN1):c.520C>A (p.Leu174Met),True,Pathogenic,no assertion criteria provided,L,174.0,M,P/LP,True,TM3,True
+PSEN1,18146,VCV000018146,NM_000021.4(PSEN1):c.497T>C (p.Leu166Pro),True,Pathogenic,"criteria provided, single submitter",L,166.0,P,P/LP,True,Cytoplasmic,False
+PSEN1,18145,VCV000018145,NM_000021.4(PSEN1):c.338T>C (p.Leu113Pro),True,Likely pathogenic,"criteria provided, multiple submitters, no conflicts",L,113.0,P,P/LP,True,Lumenal,False
+PSEN1,18144,VCV000018144,NM_000021.4(PSEN1):c.796G>A (p.Gly266Ser),True,Likely pathogenic,"criteria provided, single submitter",G,266.0,S,P/LP,True,TM6,True
+PSEN1,18143,VCV000018143,NM_000021.4(PSEN1):c.617G>C (p.Gly206Ala),True,Pathogenic,"criteria provided, multiple submitters, no conflicts",G,206.0,A,P/LP,True,TM4,True
+PSEN1,18142,VCV000018142,NM_000021.4(PSEN1):c.275G>C (p.Cys92Ser),True,Pathogenic,no assertion criteria provided,C,92.0,S,P/LP,True,TM1,True
+PSEN1,18141,VCV000018141,NM_000021.4(PSEN1):c.1300_1301delinsTG (p.Ala434Cys),True,Pathogenic,"criteria provided, single submitter",A,434.0,C,P/LP,True,TM9,True
+PSEN1,18139,VCV000018139,NM_000021.4(PSEN1):c.833G>C (p.Arg278Thr),True,Pathogenic,"criteria provided, single submitter",R,278.0,T,P/LP,True,Cytoplasmic,False
+PSEN1,18138,VCV000018138,NM_000021.4(PSEN1):c.749T>C (p.Leu250Ser),True,Pathogenic,no assertion criteria provided,L,250.0,S,P/LP,True,TM6,True
+PSEN1,18137,VCV000018137,NM_000021.4(PSEN1):c.438G>A (p.Met146Ile),True,Pathogenic,no assertion criteria provided,M,146.0,I,P/LP,True,TM2,True
+PSEN1,18136,VCV000018136,NM_000021.4(PSEN1):c.1276G>C (p.Ala426Pro),True,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",A,426.0,P,P/LP,True,TM8,True
+PSEN1,18135,VCV000018135,NM_000021.4(PSEN1):c.360A>T (p.Glu120Asp),True,Pathogenic,no assertion criteria provided,E,120.0,D,P/LP,True,Lumenal,False
+PSEN1,18133,VCV000018133,NM_000021.4(PSEN1):c.799C>T (p.Pro267Ser),True,Likely pathogenic,"criteria provided, single submitter",P,267.0,S,P/LP,True,TM6,True
+PSEN1,18132,VCV000018132,NM_000021.4(PSEN1):c.839A>G (p.Glu280Gly),True,Pathogenic,"criteria provided, multiple submitters, no conflicts",E,280.0,G,P/LP,True,Cytoplasmic,False
+PSEN1,18131,VCV000018131,NM_000021.4(PSEN1):c.839A>C (p.Glu280Ala),True,Pathogenic,"criteria provided, single submitter",E,280.0,A,P/LP,True,Cytoplasmic,False
+PSEN1,18130,VCV000018130,NM_000021.4(PSEN1):c.487C>T (p.His163Tyr),True,Pathogenic,"criteria provided, single submitter",H,163.0,Y,P/LP,True,Cytoplasmic,False
+PSEN1,18129,VCV000018129,NM_000021.4(PSEN1):c.436A>G (p.Met146Val),True,Pathogenic,"criteria provided, single submitter",M,146.0,V,P/LP,True,TM2,True
+PSEN1,18128,VCV000018128,NM_000021.4(PSEN1):c.415A>G (p.Met139Val),True,Pathogenic,"criteria provided, multiple submitters, no conflicts",M,139.0,V,P/LP,True,TM2,True
+PSEN1,18127,VCV000018127,NM_000021.4(PSEN1):c.1229G>A (p.Cys410Tyr),True,Pathogenic,"criteria provided, single submitter",C,410.0,Y,P/LP,True,TM8,True
+PSEN1,18126,VCV000018126,NM_000021.4(PSEN1):c.856C>G (p.Leu286Val),True,Pathogenic,"criteria provided, multiple submitters, no conflicts",L,286.0,V,P/LP,True,Cytoplasmic,False
+PSEN1,18125,VCV000018125,NM_000021.4(PSEN1):c.737C>A (p.Ala246Glu),True,Pathogenic,"criteria provided, multiple submitters, no conflicts",A,246.0,E,P/LP,True,Lumenal,False
+PSEN1,18124,VCV000018124,NM_000021.4(PSEN1):c.488A>G (p.His163Arg),True,Pathogenic,"criteria provided, multiple submitters, no conflicts",H,163.0,R,P/LP,True,Cytoplasmic,False
+PSEN1,18123,VCV000018123,NM_000021.4(PSEN1):c.436A>C (p.Met146Leu),True,Pathogenic,"criteria provided, multiple submitters, no conflicts",M,146.0,L,P/LP,True,TM2,True
+PSEN2,5019948,VCV005019948,NM_000447.3(PSEN2):c.716T>C (p.Met239Thr),True,Likely pathogenic,"criteria provided, single submitter",M,239.0,T,P/LP,True,TM5,True
+PSEN2,4986655,VCV004986655,NM_000447.3(PSEN2):c.184C>G (p.Arg62Gly),True,Uncertain significance,"criteria provided, single submitter",R,62.0,G,VUS,True,Cytoplasmic,False
+PSEN2,4941961,VCV004941961,NM_000447.3(PSEN2):c.550A>G (p.Thr184Ala),True,Uncertain significance,"criteria provided, single submitter",T,184.0,A,VUS,True,TM3,True
+PSEN2,4941953,VCV004941953,NM_000447.3(PSEN2):c.134C>A (p.Ala45Asp),True,Uncertain significance,"criteria provided, single submitter",A,45.0,D,VUS,True,Cytoplasmic,False
+PSEN2,4885188,VCV004885188,NM_000447.3(PSEN2):c.632T>A (p.Phe211Tyr),True,Uncertain significance,"criteria provided, single submitter",F,211.0,Y,VUS,True,TM4,True
+PSEN2,4881689,VCV004881689,NM_000447.3(PSEN2):c.1316A>G (p.Asp439Gly),True,Uncertain significance,"criteria provided, single submitter",D,439.0,G,VUS,True,Cytoplasmic,False
+PSEN2,4881634,VCV004881634,NM_000447.3(PSEN2):c.1040A>G (p.Tyr347Cys),True,Uncertain significance,"criteria provided, single submitter",Y,347.0,C,VUS,True,Cytoplasmic,False
+PSEN2,4862602,VCV004862602,NM_000447.3(PSEN2):c.76C>T (p.Pro26Ser),True,Uncertain significance,"criteria provided, single submitter",P,26.0,S,VUS,True,Cytoplasmic,False
+PSEN2,4853471,VCV004853471,NM_000447.3(PSEN2):c.770G>T (p.Gly257Val),True,Uncertain significance,"criteria provided, single submitter",G,257.0,V,VUS,True,TM6,True
+PSEN2,4849956,VCV004849956,NM_000447.3(PSEN2):c.1229A>G (p.Lys410Arg),True,Uncertain significance,no assertion criteria provided,K,410.0,R,VUS,True,Cytoplasmic,False
+PSEN2,4848330,VCV004848330,NM_000447.3(PSEN2):c.781G>C (p.Val261Leu),True,Likely benign,"criteria provided, single submitter",V,261.0,L,B/LB,True,TM6,True
+PSEN2,4840721,VCV004840721,NM_000447.3(PSEN2):c.697A>G (p.Ile233Val),True,Uncertain significance,"criteria provided, single submitter",I,233.0,V,VUS,True,TM5,True
+PSEN2,4806493,VCV004806493,NM_000447.3(PSEN2):c.854A>G (p.Asn285Ser),True,Uncertain significance,"criteria provided, single submitter",N,285.0,S,VUS,True,Cytoplasmic,False
+PSEN2,4805209,VCV004805209,NM_000447.3(PSEN2):c.1043C>T (p.Pro348Leu),True,Uncertain significance,"criteria provided, single submitter",P,348.0,L,VUS,True,Cytoplasmic,False
+PSEN2,4763759,VCV004763759,NM_000447.3(PSEN2):c.524C>T (p.Ser175Phe),True,Pathogenic,"criteria provided, single submitter",S,175.0,F,P/LP,True,TM3,True
+PSEN2,4750340,VCV004750340,NM_000447.3(PSEN2):c.379G>A (p.Asp127Asn),True,Uncertain significance,"criteria provided, single submitter",D,127.0,N,VUS,True,Lumenal,False
+PSEN2,4743994,VCV004743994,NM_000447.3(PSEN2):c.938G>C (p.Gly313Ala),True,Uncertain significance,"criteria provided, single submitter",G,313.0,A,VUS,True,Cytoplasmic,False
+PSEN2,4742863,VCV004742863,NM_000447.3(PSEN2):c.883T>C (p.Ser295Pro),True,Uncertain significance,"criteria provided, single submitter",S,295.0,P,VUS,True,Cytoplasmic,False
+PSEN2,4741751,VCV004741751,NM_000447.3(PSEN2):c.281C>G (p.Pro94Arg),True,Uncertain significance,"criteria provided, single submitter",P,94.0,R,VUS,True,TM1,True
+PSEN2,4731375,VCV004731375,NM_000447.3(PSEN2):c.65C>T (p.Ser22Leu),True,Uncertain significance,"criteria provided, single submitter",S,22.0,L,VUS,True,Cytoplasmic,False
+PSEN2,4701671,VCV004701671,NM_000447.3(PSEN2):c.215C>T (p.Pro72Leu),True,Uncertain significance,"criteria provided, single submitter",P,72.0,L,VUS,True,Cytoplasmic,False
+PSEN2,4701011,VCV004701011,NM_000447.3(PSEN2):c.8C>A (p.Thr3Lys),True,Uncertain significance,"criteria provided, single submitter",T,3.0,K,VUS,True,Cytoplasmic,False
+PSEN2,4688247,VCV004688247,NM_000447.3(PSEN2):c.188A>G (p.Tyr63Cys),True,Uncertain significance,"criteria provided, single submitter",Y,63.0,C,VUS,True,Cytoplasmic,False
+PSEN2,4687952,VCV004687952,NM_000447.3(PSEN2):c.1145G>T (p.Ser382Ile),True,Uncertain significance,"criteria provided, single submitter",S,382.0,I,VUS,True,TM7,True
+PSEN2,4628558,VCV004628558,NM_000447.3(PSEN2):c.793G>A (p.Val265Met),True,Uncertain significance,"criteria provided, single submitter",V,265.0,M,VUS,True,TM6,True
+PSEN2,4628557,VCV004628557,NM_000447.3(PSEN2):c.1148G>A (p.Gly383Glu),True,Uncertain significance,"criteria provided, single submitter",G,383.0,E,VUS,True,Lumenal,False
+PSEN2,4628556,VCV004628556,NM_000447.3(PSEN2):c.19T>C (p.Ser7Pro),True,Uncertain significance,"criteria provided, single submitter",S,7.0,P,VUS,True,Cytoplasmic,False
+PSEN2,4542284,VCV004542284,NM_000447.3(PSEN2):c.395G>T (p.Gly132Val),True,Uncertain significance,"criteria provided, single submitter",G,132.0,V,VUS,True,Lumenal,False
+PSEN2,4542280,VCV004542280,NM_000447.3(PSEN2):c.362A>G (p.Tyr121Cys),True,Uncertain significance,"criteria provided, single submitter",Y,121.0,C,VUS,True,Lumenal,False
+PSEN2,4527931,VCV004527931,NM_000447.3(PSEN2):c.1266C>G (p.Phe422Leu),True,Uncertain significance,"criteria provided, multiple submitters, no conflicts",F,422.0,L,VUS,True,Helical,True
+PSEN2,4376878,VCV004376878,NM_000447.3(PSEN2):c.907G>A (p.Gly303Ser),True,,,G,303.0,S,Other/none,True,Cytoplasmic,False
+PSEN2,4376797,VCV004376797,NM_000447.3(PSEN2):c.261C>G (p.His87Gln),True,,,H,87.0,Q,Other/none,True,Cytoplasmic,False
+PSEN2,4146162,VCV004146162,NM_000447.3(PSEN2):c.15G>A (p.Met5Ile),True,Uncertain significance,"criteria provided, single submitter",M,5.0,I,VUS,True,Cytoplasmic,False
+PSEN2,4146161,VCV004146161,NM_000447.3(PSEN2):c.757T>C (p.Trp253Arg),True,Uncertain significance,"criteria provided, single submitter",W,253.0,R,VUS,True,TM6,True
+PSEN2,4146160,VCV004146160,NM_000447.3(PSEN2):c.1294A>C (p.Asn432His),True,Uncertain significance,"criteria provided, single submitter",N,432.0,H,VUS,True,Helical,True
+PSEN2,4146159,VCV004146159,NM_000447.3(PSEN2):c.241C>G (p.Leu81Val),True,Uncertain significance,"criteria provided, single submitter",L,81.0,V,VUS,True,Cytoplasmic,False
+PSEN2,4079826,VCV004079826,NM_000447.3(PSEN2):c.631T>G (p.Phe211Val),True,Uncertain significance,"criteria provided, single submitter",F,211.0,V,VUS,True,TM4,True
+PSEN2,3939414,VCV003939414,NM_000447.3(PSEN2):c.260A>G (p.His87Arg),True,Uncertain significance,"criteria provided, single submitter",H,87.0,R,VUS,True,Cytoplasmic,False
+PSEN2,3907248,VCV003907248,NM_000447.3(PSEN2):c.1078G>A (p.Val360Met),True,Uncertain significance,"criteria provided, single submitter",V,360.0,M,VUS,True,Cytoplasmic,False
+PSEN2,3901840,VCV003901840,NM_000447.3(PSEN2):c.83C>T (p.Pro28Leu),True,Uncertain significance,"criteria provided, single submitter",P,28.0,L,VUS,True,Cytoplasmic,False
+PSEN2,3901837,VCV003901837,NM_000447.3(PSEN2):c.1150G>T (p.Asp384Tyr),True,Uncertain significance,"criteria provided, single submitter",D,384.0,Y,VUS,True,Lumenal,False
+PSEN2,3892203,VCV003892203,NM_000447.3(PSEN2):c.147C>A (p.Ser49Arg),True,Uncertain significance,"criteria provided, multiple submitters, no conflicts",S,49.0,R,VUS,True,Cytoplasmic,False
+PSEN2,3784246,VCV003784246,NM_000447.3(PSEN2):c.1174T>A (p.Phe392Ile),True,Uncertain significance,"criteria provided, single submitter",F,392.0,I,VUS,True,TM8,True
+PSEN2,3719964,VCV003719964,NM_000447.3(PSEN2):c.812A>G (p.Lys271Arg),True,Uncertain significance,"criteria provided, single submitter",K,271.0,R,VUS,True,Cytoplasmic,False
+PSEN2,3712111,VCV003712111,NM_000447.3(PSEN2):c.4C>T (p.Leu2Phe),True,Uncertain significance,"criteria provided, single submitter",L,2.0,F,VUS,True,Cytoplasmic,False
+PSEN2,3699857,VCV003699857,NM_000447.3(PSEN2):c.276T>G (p.Phe92Leu),True,Uncertain significance,"criteria provided, single submitter",F,92.0,L,VUS,True,TM1,True
+PSEN2,3690658,VCV003690658,NM_000447.3(PSEN2):c.1235C>T (p.Ala412Val),True,Uncertain significance,"criteria provided, single submitter",A,412.0,V,VUS,True,Cytoplasmic,False
+PSEN2,3690146,VCV003690146,NM_000447.3(PSEN2):c.769G>A (p.Gly257Ser),True,Uncertain significance,"criteria provided, single submitter",G,257.0,S,VUS,True,TM6,True
+PSEN2,3675772,VCV003675772,NM_000447.3(PSEN2):c.101G>T (p.Gly34Val),True,Uncertain significance,"criteria provided, single submitter",G,34.0,V,VUS,True,Cytoplasmic,False
+PSEN2,3649627,VCV003649627,NM_000447.3(PSEN2):c.1300G>T (p.Val434Leu),True,Uncertain significance,"criteria provided, single submitter",V,434.0,L,VUS,True,Helical,True
+PSEN2,3645046,VCV003645046,NM_000447.3(PSEN2):c.359T>G (p.Ile120Ser),True,Uncertain significance,"criteria provided, single submitter",I,120.0,S,VUS,True,Lumenal,False
+PSEN2,3623652,VCV003623652,NM_000447.3(PSEN2):c.502A>G (p.Ile168Val),True,Uncertain significance,"criteria provided, single submitter",I,168.0,V,VUS,True,TM3,True
+PSEN2,3380653,VCV003380653,NM_000447.3(PSEN2):c.1024C>T (p.Pro342Ser),True,Uncertain significance,"criteria provided, single submitter",P,342.0,S,VUS,True,Cytoplasmic,False
+PSEN2,3380643,VCV003380643,NM_000447.3(PSEN2):c.50G>A (p.Arg17Gln),True,Uncertain significance,"criteria provided, single submitter",R,17.0,Q,VUS,True,Cytoplasmic,False
+PSEN2,3366709,VCV003366709,NM_000447.3(PSEN2):c.872C>T (p.Ala291Val),True,Uncertain significance,"criteria provided, multiple submitters, no conflicts",A,291.0,V,VUS,True,Cytoplasmic,False
+PSEN2,3347468,VCV003347468,NM_000447.3(PSEN2):c.421A>G (p.Asn141Asp),True,Uncertain significance,no assertion criteria provided,N,141.0,D,VUS,True,TM2,True
+PSEN2,3336560,VCV003336560,NM_000447.3(PSEN2):c.1190T>C (p.Ile397Thr),True,Uncertain significance,"criteria provided, single submitter",I,397.0,T,VUS,True,TM8,True
+PSEN2,3310853,VCV003310853,NM_000447.3(PSEN2):c.147C>G (p.Ser49Arg),True,Uncertain significance,"criteria provided, single submitter",S,49.0,R,VUS,True,Cytoplasmic,False
+PSEN2,3254878,VCV003254878,NM_000447.3(PSEN2):c.16G>A (p.Ala6Thr),True,Uncertain significance,"criteria provided, single submitter",A,6.0,T,VUS,True,Cytoplasmic,False
+PSEN2,3239595,VCV003239595,NM_000447.3(PSEN2):c.368C>T (p.Pro123Leu),True,Uncertain significance,"criteria provided, single submitter",P,123.0,L,VUS,True,Lumenal,False
+PSEN2,3220182,VCV003220182,NM_000447.3(PSEN2):c.773C>A (p.Ala258Asp),True,Uncertain significance,"criteria provided, single submitter",A,258.0,D,VUS,True,TM6,True
+PSEN2,3068876,VCV003068876,NM_000447.3(PSEN2):c.989G>C (p.Ser330Thr),True,Uncertain significance,"criteria provided, single submitter",S,330.0,T,VUS,True,Cytoplasmic,False
+PSEN2,3048009,VCV003048009,NM_000447.3(PSEN2):c.1130C>T (p.Ala377Val),True,Uncertain significance,no assertion criteria provided,A,377.0,V,VUS,True,TM7,True
+PSEN2,3018022,VCV003018022,NM_000447.3(PSEN2):c.1240C>T (p.Pro414Ser),True,Uncertain significance,"criteria provided, single submitter",P,414.0,S,VUS,True,Helical,True
+PSEN2,3010845,VCV003010845,NM_000447.3(PSEN2):c.864A>G (p.Ile288Met),True,Uncertain significance,"criteria provided, single submitter",I,288.0,M,VUS,True,Cytoplasmic,False
+PSEN2,3008031,VCV003008031,NM_000447.3(PSEN2):c.842C>A (p.Ala281Asp),True,Uncertain significance,"criteria provided, single submitter",A,281.0,D,VUS,True,Cytoplasmic,False
+PSEN2,2985383,VCV002985383,NM_000447.3(PSEN2):c.850A>G (p.Arg284Gly),True,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",R,284.0,G,Conflicting,True,Cytoplasmic,False
+PSEN2,2977726,VCV002977726,NM_000447.3(PSEN2):c.427C>T (p.Leu143Phe),True,Uncertain significance,"criteria provided, single submitter",L,143.0,F,VUS,True,TM2,True
+PSEN2,2920003,VCV002920003,NM_000447.3(PSEN2):c.589G>A (p.Val197Met),True,Uncertain significance,"criteria provided, multiple submitters, no conflicts",V,197.0,M,VUS,True,Lumenal,False
+PSEN2,2911282,VCV002911282,NM_000447.3(PSEN2):c.165C>A (p.Asp55Glu),True,Uncertain significance,"criteria provided, single submitter",D,55.0,E,VUS,True,Cytoplasmic,False
+PSEN2,2812831,VCV002812831,NM_000447.3(PSEN2):c.880T>G (p.Tyr294Asp),True,Uncertain significance,"criteria provided, single submitter",Y,294.0,D,VUS,True,Cytoplasmic,False
+PSEN2,2810305,VCV002810305,NM_000447.3(PSEN2):c.436A>T (p.Ile146Phe),True,Uncertain significance,"criteria provided, multiple submitters, no conflicts",I,146.0,F,VUS,True,TM2,True
+PSEN2,2782904,VCV002782904,NM_000447.3(PSEN2):c.622G>A (p.Val208Ile),True,Uncertain significance,"criteria provided, single submitter",V,208.0,I,VUS,True,TM4,True
+PSEN2,2729756,VCV002729756,NM_000447.3(PSEN2):c.1307C>T (p.Pro436Leu),True,Uncertain significance,"criteria provided, single submitter",P,436.0,L,VUS,True,Cytoplasmic,False
+PSEN2,2727425,VCV002727425,NM_000447.3(PSEN2):c.566G>C (p.Gly189Ala),True,Uncertain significance,"criteria provided, single submitter",G,189.0,A,VUS,True,Lumenal,False
+PSEN2,2722207,VCV002722207,NM_000447.3(PSEN2):c.349G>A (p.Gly117Arg),True,Uncertain significance,"criteria provided, single submitter",G,117.0,R,VUS,True,Lumenal,False
+PSEN2,2697298,VCV002697298,NM_000447.3(PSEN2):c.194G>A (p.Cys65Tyr),True,Uncertain significance,"criteria provided, multiple submitters, no conflicts",C,65.0,Y,VUS,True,Cytoplasmic,False
+PSEN2,2639974,VCV002639974,NM_000447.3(PSEN2):c.926C>A (p.Pro309His),True,Uncertain significance,"criteria provided, single submitter",P,309.0,H,VUS,True,Cytoplasmic,False
+PSEN2,2639973,VCV002639973,NM_000447.3(PSEN2):c.665A>C (p.Lys222Thr),True,Uncertain significance,"criteria provided, single submitter",K,222.0,T,VUS,True,Cytoplasmic,False
+PSEN2,2632528,VCV002632528,NM_000447.3(PSEN2):c.2T>G (p.Met1Arg),True,Uncertain significance,"criteria provided, single submitter",M,1.0,R,VUS,True,Cytoplasmic,False
+PSEN2,2630922,VCV002630922,NM_000447.3(PSEN2):c.105G>T (p.Arg35Ser),True,Uncertain significance,"criteria provided, single submitter",R,35.0,S,VUS,True,Cytoplasmic,False
+PSEN2,2531235,VCV002531235,NM_000447.3(PSEN2):c.1168G>T (p.Ala390Ser),True,Uncertain significance,"criteria provided, single submitter",A,390.0,S,VUS,True,TM8,True
+PSEN2,2498447,VCV002498447,NM_000447.3(PSEN2):c.904G>T (p.Val302Phe),True,Uncertain significance,"criteria provided, single submitter",V,302.0,F,VUS,True,Cytoplasmic,False
+PSEN2,2488385,VCV002488385,NM_000447.3(PSEN2):c.1288A>G (p.Thr430Ala),True,Uncertain significance,"criteria provided, single submitter",T,430.0,A,VUS,True,Helical,True
+PSEN2,2442519,VCV002442519,NM_000447.3(PSEN2):c.236T>C (p.Leu79Pro),True,Uncertain significance,"criteria provided, multiple submitters, no conflicts",L,79.0,P,VUS,True,Cytoplasmic,False
+PSEN2,2435272,VCV002435272,NM_000447.3(PSEN2):c.506A>G (p.His169Arg),True,Uncertain significance,"criteria provided, single submitter",H,169.0,R,VUS,True,TM3,True
+PSEN2,2421135,VCV002421135,NM_000447.3(PSEN2):c.1009C>T (p.Pro337Ser),True,Uncertain significance,"criteria provided, single submitter",P,337.0,S,VUS,True,Cytoplasmic,False
+PSEN2,2408050,VCV002408050,NM_000447.3(PSEN2):c.1260C>G (p.Ile420Met),True,Uncertain significance,"criteria provided, single submitter",I,420.0,M,VUS,True,Helical,True
+PSEN2,2282340,VCV002282340,NM_000447.3(PSEN2):c.217C>T (p.Pro73Ser),True,Uncertain significance,"criteria provided, single submitter",P,73.0,S,VUS,True,Cytoplasmic,False
+PSEN2,2239312,VCV002239312,NM_000447.3(PSEN2):c.992T>C (p.Phe331Ser),True,Uncertain significance,"criteria provided, single submitter",F,331.0,S,VUS,True,Cytoplasmic,False
+PSEN2,2202993,VCV002202993,NM_000447.3(PSEN2):c.713T>C (p.Leu238Pro),True,Uncertain significance,"criteria provided, multiple submitters, no conflicts",L,238.0,P,VUS,True,TM5,True
+PSEN2,2195064,VCV002195064,NM_000447.3(PSEN2):c.348T>A (p.Asn116Lys),True,Uncertain significance,"criteria provided, single submitter",N,116.0,K,VUS,True,Lumenal,False
+PSEN2,2145486,VCV002145486,NM_000447.3(PSEN2):c.1303C>T (p.Arg435Trp),True,Likely benign,"criteria provided, single submitter",R,435.0,W,B/LB,True,Cytoplasmic,False
+PSEN2,2117846,VCV002117846,NM_000447.3(PSEN2):c.260_261delinsTT (p.His87Leu),True,Uncertain significance,"criteria provided, single submitter",H,87.0,L,VUS,True,Cytoplasmic,False
+PSEN2,2047817,VCV002047817,NM_000447.3(PSEN2):c.328C>T (p.Arg110Cys),True,Uncertain significance,"criteria provided, multiple submitters, no conflicts",R,110.0,C,VUS,True,Lumenal,False
+PSEN2,2038073,VCV002038073,NM_000447.3(PSEN2):c.877A>T (p.Ile293Leu),True,Uncertain significance,"criteria provided, single submitter",I,293.0,L,VUS,True,Cytoplasmic,False
+PSEN2,2037006,VCV002037006,NM_000447.3(PSEN2):c.893T>C (p.Met298Thr),True,Uncertain significance,"criteria provided, single submitter",M,298.0,T,VUS,True,Cytoplasmic,False
+PSEN2,1960208,VCV001960208,NM_000447.3(PSEN2):c.1243G>A (p.Ala415Thr),True,Uncertain significance,"criteria provided, single submitter",A,415.0,T,VUS,True,Helical,True
+PSEN2,1921409,VCV001921409,NM_000447.3(PSEN2):c.539T>C (p.Leu180Pro),True,Uncertain significance,"criteria provided, single submitter",L,180.0,P,VUS,True,TM3,True
+PSEN2,1807409,VCV001807409,NM_000447.3(PSEN2):c.1197G>T (p.Leu399Phe),True,Uncertain significance,"criteria provided, single submitter",L,399.0,F,VUS,True,TM8,True
+PSEN2,1802211,VCV001802211,NM_000447.3(PSEN2):c.250G>A (p.Gly84Arg),True,Uncertain significance,"criteria provided, multiple submitters, no conflicts",G,84.0,R,VUS,True,Cytoplasmic,False
+PSEN2,1678339,VCV001678339,NM_000447.3(PSEN2):c.902C>T (p.Thr301Met),True,Uncertain significance,"criteria provided, multiple submitters, no conflicts",T,301.0,M,VUS,True,Cytoplasmic,False
+PSEN2,1678072,VCV001678072,NM_000447.3(PSEN2):c.307G>A (p.Val103Ile),True,Uncertain significance,"criteria provided, multiple submitters, no conflicts",V,103.0,I,VUS,True,TM1,True
+PSEN2,1480094,VCV001480094,NM_000447.3(PSEN2):c.671C>T (p.Pro224Leu),True,Uncertain significance,"criteria provided, single submitter",P,224.0,L,VUS,True,TM5,True
+PSEN2,1476919,VCV001476919,NM_000447.3(PSEN2):c.1046G>A (p.Gly349Glu),True,Uncertain significance,"criteria provided, single submitter",G,349.0,E,VUS,True,Cytoplasmic,False
+PSEN2,1464398,VCV001464398,NM_000447.3(PSEN2):c.298A>G (p.Ile100Val),True,Uncertain significance,"criteria provided, single submitter",I,100.0,V,VUS,True,TM1,True
+PSEN2,1448178,VCV001448178,NM_000447.3(PSEN2):c.1160C>T (p.Thr387Ile),True,Uncertain significance,"criteria provided, multiple submitters, no conflicts",T,387.0,I,VUS,True,Lumenal,False
+PSEN2,1446296,VCV001446296,NM_000447.3(PSEN2):c.85C>T (p.Arg29Cys),True,Uncertain significance,"criteria provided, multiple submitters, no conflicts",R,29.0,C,VUS,True,Cytoplasmic,False
+PSEN2,1433525,VCV001433525,NM_000447.3(PSEN2):c.956A>G (p.Tyr319Cys),True,Uncertain significance,"criteria provided, single submitter",Y,319.0,C,VUS,True,Cytoplasmic,False
+PSEN2,1413607,VCV001413607,NM_000447.3(PSEN2):c.81_82delinsAA (p.Pro28Thr),True,Uncertain significance,"criteria provided, single submitter",P,28.0,T,VUS,True,Cytoplasmic,False
+PSEN2,1401811,VCV001401811,NM_000447.3(PSEN2):c.277G>A (p.Val93Met),True,Uncertain significance,"criteria provided, single submitter",V,93.0,M,VUS,True,TM1,True
+PSEN2,1358917,VCV001358917,NM_000447.3(PSEN2):c.139T>G (p.Trp47Gly),True,Uncertain significance,"criteria provided, single submitter",W,47.0,G,VUS,True,Cytoplasmic,False
+PSEN2,1346683,VCV001346683,NM_000447.3(PSEN2):c.1330C>T (p.His444Tyr),True,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",H,444.0,Y,Conflicting,True,Cytoplasmic,False
+PSEN2,1338977,VCV001338977,NM_000447.3(PSEN2):c.584A>G (p.Tyr195Cys),True,Uncertain significance,"criteria provided, multiple submitters, no conflicts",Y,195.0,C,VUS,True,Lumenal,False
+PSEN2,1100640,VCV001100640,NM_000447.3(PSEN2):c.505C>A (p.His169Asn),True,Benign/Likely benign,"criteria provided, multiple submitters, no conflicts",H,169.0,N,B/LB,True,TM3,True
+PSEN2,1063072,VCV001063072,NM_000447.3(PSEN2):c.260_261inv (p.His87Arg),True,Uncertain significance,"criteria provided, single submitter",H,87.0,R,VUS,True,Cytoplasmic,False
+PSEN2,1054623,VCV001054623,NM_000447.3(PSEN2):c.203T>C (p.Val68Ala),True,Uncertain significance,"criteria provided, multiple submitters, no conflicts",V,68.0,A,VUS,True,Cytoplasmic,False
+PSEN2,1050746,VCV001050746,NM_000447.3(PSEN2):c.640G>T (p.Val214Leu),True,Benign/Likely benign,"criteria provided, multiple submitters, no conflicts",V,214.0,L,B/LB,True,TM4,True
+PSEN2,1021859,VCV001021859,NM_000447.3(PSEN2):c.401G>A (p.Arg134His),True,Uncertain significance,"criteria provided, single submitter",R,134.0,H,VUS,True,Lumenal,False
+PSEN2,972418,VCV000972418,NM_000447.3(PSEN2):c.482A>G (p.Lys161Arg),True,Uncertain significance,"criteria provided, single submitter",K,161.0,R,VUS,True,Cytoplasmic,False
+PSEN2,947401,VCV000947401,NM_000447.3(PSEN2):c.928T>C (p.Ser310Pro),True,Uncertain significance,"criteria provided, single submitter",S,310.0,P,VUS,True,Cytoplasmic,False
+PSEN2,876474,VCV000876474,NM_000447.3(PSEN2):c.1304G>A (p.Arg435Gln),True,Uncertain significance,"criteria provided, multiple submitters, no conflicts",R,435.0,Q,VUS,True,Cytoplasmic,False
+PSEN2,876473,VCV000876473,NM_000447.3(PSEN2):c.1262C>T (p.Thr421Met),True,Uncertain significance,"criteria provided, multiple submitters, no conflicts",T,421.0,M,VUS,True,Helical,True
+PSEN2,875452,VCV000875452,NM_000447.3(PSEN2):c.1177G>A (p.Val393Met),True,Uncertain significance,"criteria provided, multiple submitters, no conflicts",V,393.0,M,VUS,True,TM8,True
+PSEN2,874475,VCV000874475,NM_000447.3(PSEN2):c.729C>G (p.Phe243Leu),True,Uncertain significance,"criteria provided, single submitter",F,243.0,L,VUS,True,TM5,True
+PSEN2,872950,VCV000872950,NM_000447.3(PSEN2):c.53C>T (p.Thr18Met),True,Uncertain significance,"criteria provided, multiple submitters, no conflicts",T,18.0,M,VUS,True,Cytoplasmic,False
+PSEN2,855512,VCV000855512,NM_000447.3(PSEN2):c.80C>T (p.Thr27Met),True,Uncertain significance,"criteria provided, multiple submitters, no conflicts",T,27.0,M,VUS,True,Cytoplasmic,False
+PSEN2,806369,VCV000806369,NM_000447.3(PSEN2):c.314C>T (p.Thr105Ile),True,Uncertain significance,"criteria provided, single submitter",T,105.0,I,VUS,True,TM1,True
+PSEN2,806368,VCV000806368,NM_000447.3(PSEN2):c.245A>C (p.Lys82Thr),True,Uncertain significance,"criteria provided, single submitter",K,82.0,T,VUS,True,Cytoplasmic,False
+PSEN2,805253,VCV000805253,NM_000447.3(PSEN2):c.1139C>T (p.Thr380Met),True,Uncertain significance,"criteria provided, multiple submitters, no conflicts",T,380.0,M,VUS,True,TM7,True
+PSEN2,798264,VCV000798264,NM_000447.3(PSEN2):c.1163C>T (p.Thr388Met),True,Likely benign,"criteria provided, single submitter",T,388.0,M,B/LB,True,Lumenal,False
+PSEN2,721218,VCV000721218,NM_000447.3(PSEN2):c.100G>A (p.Gly34Ser),True,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",G,34.0,S,Conflicting,True,Cytoplasmic,False
+PSEN2,705974,VCV000705974,NM_000447.3(PSEN2):c.754G>A (p.Ala252Thr),True,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",A,252.0,T,Conflicting,True,TM6,True
+PSEN2,705672,VCV000705672,NM_000447.3(PSEN2):c.162G>C (p.Glu54Asp),True,Benign/Likely benign,"criteria provided, multiple submitters, no conflicts",E,54.0,D,B/LB,True,Cytoplasmic,False
+PSEN2,695724,VCV000695724,NM_000447.3(PSEN2):c.520A>G (p.Met174Val),True,Benign/Likely benign,"criteria provided, multiple submitters, no conflicts",M,174.0,V,B/LB,True,TM3,True
+PSEN2,652702,VCV000652702,NM_000447.3(PSEN2):c.772G>A (p.Ala258Thr),True,Uncertain significance,"criteria provided, multiple submitters, no conflicts",A,258.0,T,VUS,True,TM6,True
+PSEN2,651353,VCV000651353,NM_000447.3(PSEN2):c.305T>C (p.Val102Ala),True,Uncertain significance,"criteria provided, single submitter",V,102.0,A,VUS,True,TM1,True
+PSEN2,646449,VCV000646449,NM_000447.3(PSEN2):c.241C>T (p.Leu81Phe),True,Uncertain significance,"criteria provided, multiple submitters, no conflicts",L,81.0,F,VUS,True,Cytoplasmic,False
+PSEN2,586387,VCV000586387,NM_000447.3(PSEN2):c.89C>T (p.Ser30Phe),True,Uncertain significance,"criteria provided, multiple submitters, no conflicts",S,30.0,F,VUS,True,Cytoplasmic,False
+PSEN2,569712,VCV000569712,NM_000447.3(PSEN2):c.487C>T (p.Arg163Cys),True,Uncertain significance,"criteria provided, single submitter",R,163.0,C,VUS,True,Cytoplasmic,False
+PSEN2,567646,VCV000567646,NM_000447.3(PSEN2):c.184C>T (p.Arg62Cys),True,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",R,62.0,C,Conflicting,True,Cytoplasmic,False
+PSEN2,448151,VCV000448151,NM_000447.3(PSEN2):c.712C>T (p.Leu238Phe),True,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",L,238.0,F,Conflicting,True,TM5,True
+PSEN2,448149,VCV000448149,NM_000447.3(PSEN2):c.415G>A (p.Val139Met),True,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",V,139.0,M,Conflicting,True,TM2,True
+PSEN2,448148,VCV000448148,NM_000447.3(PSEN2):c.262G>A (p.Val88Met),True,Uncertain significance,"criteria provided, single submitter",V,88.0,M,VUS,True,TM1,True
+PSEN2,424013,VCV000424013,NM_000447.3(PSEN2):c.448G>A (p.Val150Met),True,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",V,150.0,M,Conflicting,True,TM2,True
+PSEN2,295993,VCV000295993,NM_000447.3(PSEN2):c.937G>A (p.Gly313Ser),True,Uncertain significance,"criteria provided, multiple submitters, no conflicts",G,313.0,S,VUS,True,Cytoplasmic,False
+PSEN2,295990,VCV000295990,NM_000447.3(PSEN2):c.410A>G (p.Asn137Ser),True,Uncertain significance,"criteria provided, multiple submitters, no conflicts",N,137.0,S,VUS,True,Lumenal,False
+PSEN2,295987,VCV000295987,NM_000447.3(PSEN2):c.38T>C (p.Val13Ala),True,Uncertain significance,"criteria provided, multiple submitters, no conflicts",V,13.0,A,VUS,True,Cytoplasmic,False
+PSEN2,192130,VCV000192130,NM_000447.3(PSEN2):c.211C>T (p.Arg71Trp),True,Benign/Likely benign,"criteria provided, multiple submitters, no conflicts",R,71.0,W,B/LB,True,Cytoplasmic,False
+PSEN2,192129,VCV000192129,NM_000447.3(PSEN2):c.208G>A (p.Gly70Arg),True,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",G,70.0,R,Conflicting,True,Cytoplasmic,False
+PSEN2,191773,VCV000191773,NM_000447.3(PSEN2):c.1139C>A (p.Thr380Lys),True,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",T,380.0,K,Conflicting,True,TM7,True
+PSEN2,191772,VCV000191772,NM_000447.3(PSEN2):c.710C>T (p.Ala237Val),True,Uncertain significance,"criteria provided, multiple submitters, no conflicts",A,237.0,V,VUS,True,TM5,True
+PSEN2,191771,VCV000191771,NM_000447.3(PSEN2):c.205C>G (p.Pro69Ala),True,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",P,69.0,A,Conflicting,True,Cytoplasmic,False
+PSEN2,191770,VCV000191770,NM_000447.3(PSEN2):c.166G>A (p.Gly56Ser),True,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",G,56.0,S,Conflicting,True,Cytoplasmic,False
+PSEN2,191769,VCV000191769,NM_000447.3(PSEN2):c.49C>T (p.Arg17Trp),True,Uncertain significance,"criteria provided, single submitter",R,17.0,W,VUS,True,Cytoplasmic,False
+PSEN2,191768,VCV000191768,NM_000447.3(PSEN2):c.25A>G (p.Ser9Gly),True,Uncertain significance,"criteria provided, single submitter",S,9.0,G,VUS,True,Cytoplasmic,False
+PSEN2,180476,VCV000180476,NM_000447.3(PSEN2):c.149A>G (p.Gln50Arg),True,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",Q,50.0,R,Conflicting,True,Cytoplasmic,False
+PSEN2,97998,VCV000097998,NM_000447.3(PSEN2):c.1001C>G (p.Pro334Arg),True,Uncertain significance,"criteria provided, multiple submitters, no conflicts",P,334.0,R,VUS,True,Cytoplasmic,False
+PSEN2,97997,VCV000097997,NM_000447.3(PSEN2):c.683A>T (p.Gln228Leu),True,Uncertain significance,"criteria provided, single submitter",Q,228.0,L,VUS,True,TM5,True
+PSEN2,97996,VCV000097996,NM_000447.3(PSEN2):c.442G>A (p.Val148Ile),True,Uncertain significance,"criteria provided, single submitter",V,148.0,I,VUS,True,TM2,True
+PSEN2,97995,VCV000097995,NM_000447.3(PSEN2):c.185G>A (p.Arg62His),True,Benign/Likely benign,"criteria provided, multiple submitters, no conflicts",R,62.0,H,B/LB,True,Cytoplasmic,False
+PSEN2,8853,VCV000008853,NM_000447.3(PSEN2):c.254C>T (p.Ala85Val),True,Pathogenic,no assertion criteria provided,A,85.0,V,P/LP,True,Cytoplasmic,False
+PSEN2,8852,VCV000008852,NM_000447.3(PSEN2):c.389C>T (p.Ser130Leu),True,Benign/Likely benign,"criteria provided, multiple submitters, no conflicts",S,130.0,L,B/LB,True,Lumenal,False
+PSEN2,8851,VCV000008851,NM_000447.3(PSEN2):c.365C>G (p.Thr122Arg),True,Pathogenic,no assertion criteria provided,T,122.0,R,P/LP,True,Lumenal,False
+PSEN2,8850,VCV000008850,NM_000447.3(PSEN2):c.717G>A (p.Met239Ile),True,Pathogenic,no assertion criteria provided,M,239.0,I,P/LP,True,TM5,True
+PSEN2,8849,VCV000008849,NM_000447.3(PSEN2):c.364A>C (p.Thr122Pro),True,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",T,122.0,P,P/LP,True,Lumenal,False
+PSEN2,8848,VCV000008848,NM_000447.3(PSEN2):c.1289C>T (p.Thr430Met),True,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",T,430.0,M,Conflicting,True,Helical,True
+PSEN2,8847,VCV000008847,NM_000447.3(PSEN2):c.1316A>C (p.Asp439Ala),True,Uncertain significance,"criteria provided, multiple submitters, no conflicts",D,439.0,A,VUS,True,Cytoplasmic,False
+PSEN2,8846,VCV000008846,NM_000447.3(PSEN2):c.715A>G (p.Met239Val),True,Pathogenic,"criteria provided, single submitter",M,239.0,V,P/LP,True,TM5,True
+PSEN2,8845,VCV000008845,NM_000447.3(PSEN2):c.422A>T (p.Asn141Ile),True,Pathogenic,"criteria provided, multiple submitters, no conflicts",N,141.0,I,P/LP,True,TM2,True

@@ -2,3 +2,5 @@ pandas
 requests
 scikit-learn
 pytest
+scipy
+matplotlib

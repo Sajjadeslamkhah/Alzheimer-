@@ -76,3 +76,16 @@ python -m pytest -q tests
 ## Data sources
 
 PubMed (NCBI E-utilities), Europe PMC REST API, UniProtKB, VariantValidator, ClinVar, gnomAD and the Alzforum Mutations Database. Only published, de-identified data are used.
+
+## ClinVar background summary (thesis section 2.3.4)
+
+`scripts/clinvar_summary.py` queries ClinVar (NCBI E-utilities) for *PSEN1*, *PSEN2* and *APOE*,
+groups germline classifications, maps PSEN missense variants to UniProt topology and tests
+membrane-helix enrichment (exact binomial test). The raw query of 13 Dec 2026 is kept in
+`data/clinvar/`, so the thesis numbers can be reproduced exactly:
+
+```
+python scripts/clinvar_summary.py --raw data/clinvar/clinvar_raw_2026-12-13.json
+```
+
+Thesis figures (Turkish labels) are in `figures/thesis/`.
