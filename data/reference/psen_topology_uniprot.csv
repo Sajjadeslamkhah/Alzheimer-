@@ -1,0 +1,39 @@
+gene,uniprot,protein_length,feature_type,description,start,end,evidence_codes,region_label
+PSEN1,P49768,467,Topological domain,Cytoplasmic,1,82,ECO:0000269,Cytoplasmic
+PSEN1,P49768,467,Transmembrane,Helical,83,103,ECO:0000269,TM1
+PSEN1,P49768,467,Topological domain,Lumenal,104,132,ECO:0000269,Lumenal
+PSEN1,P49768,467,Transmembrane,Helical,133,153,ECO:0000269,TM2
+PSEN1,P49768,467,Topological domain,Cytoplasmic,154,166,ECO:0000269,Cytoplasmic
+PSEN1,P49768,467,Transmembrane,Helical,167,189,ECO:0000269,TM3
+PSEN1,P49768,467,Topological domain,Lumenal,190,194,ECO:0000269,Lumenal
+PSEN1,P49768,467,Transmembrane,Helical,195,216,ECO:0000269,TM4
+PSEN1,P49768,467,Topological domain,Cytoplasmic,217,220,ECO:0000269,Cytoplasmic
+PSEN1,P49768,467,Transmembrane,Helical,221,241,ECO:0000269,TM5
+PSEN1,P49768,467,Topological domain,Lumenal,242,248,ECO:0000269,Lumenal
+PSEN1,P49768,467,Transmembrane,Helical,249,272,ECO:0000269,TM6
+PSEN1,P49768,467,Topological domain,Cytoplasmic,273,380,ECO:0000269,Cytoplasmic
+PSEN1,P49768,467,Transmembrane,Helical,381,401,ECO:0000269,TM7
+PSEN1,P49768,467,Topological domain,Lumenal,402,407,ECO:0000269,Lumenal
+PSEN1,P49768,467,Transmembrane,Helical,408,428,ECO:0000269,TM8
+PSEN1,P49768,467,Topological domain,Cytoplasmic,429,432,ECO:0000269,Cytoplasmic
+PSEN1,P49768,467,Transmembrane,Helical,433,453,ECO:0000269,TM9
+PSEN1,P49768,467,Topological domain,Lumenal,454,467,ECO:0000269,Lumenal
+PSEN2,P49810,448,Topological domain,Cytoplasmic,1,87,ECO:0000255,Cytoplasmic
+PSEN2,P49810,448,Transmembrane,Helical,88,108,ECO:0000255,TM1
+PSEN2,P49810,448,Topological domain,Lumenal,109,138,ECO:0000255,Lumenal
+PSEN2,P49810,448,Transmembrane,Helical,139,159,ECO:0000255,TM2
+PSEN2,P49810,448,Topological domain,Cytoplasmic,160,166,ECO:0000255,Cytoplasmic
+PSEN2,P49810,448,Transmembrane,Helical,167,187,ECO:0000255,TM3
+PSEN2,P49810,448,Topological domain,Lumenal,188,200,ECO:0000255,Lumenal
+PSEN2,P49810,448,Transmembrane,Helical,201,221,ECO:0000255,TM4
+PSEN2,P49810,448,Topological domain,Cytoplasmic,222,223,ECO:0000255,Cytoplasmic
+PSEN2,P49810,448,Transmembrane,Helical,224,244,ECO:0000255,TM5
+PSEN2,P49810,448,Topological domain,Lumenal,245,249,ECO:0000255,Lumenal
+PSEN2,P49810,448,Transmembrane,Helical,250,270,ECO:0000255,TM6
+PSEN2,P49810,448,Topological domain,Cytoplasmic,271,361,ECO:0000255,Cytoplasmic
+PSEN2,P49810,448,Transmembrane,Helical,362,382,ECO:0000255,TM7
+PSEN2,P49810,448,Topological domain,Lumenal,383,388,ECO:0000255,Lumenal
+PSEN2,P49810,448,Transmembrane,Helical,389,409,ECO:0000255,TM8
+PSEN2,P49810,448,Topological domain,Cytoplasmic,410,413,ECO:0000255,Cytoplasmic
+PSEN2,P49810,448,Intramembrane,Helical,414,434,ECO:0000255,Helical
+PSEN2,P49810,448,Topological domain,Cytoplasmic,435,448,ECO:0000255,Cytoplasmic

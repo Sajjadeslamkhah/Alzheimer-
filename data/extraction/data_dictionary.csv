@@ -1,0 +1,45 @@
+variable,type,allowed_values_or_format,description,required
+record_id,string,e.g. PM12345678,Screening record ID from data/search/screening_set.csv,yes
+pmid,integer,PubMed ID,PubMed ID of the source publication,if available
+doi,string,10.xxxx/...,DOI of the source publication,if available
+pub_year,integer,YYYY,Publication year,yes
+study_type,category,case_report | case_series | cohort | other,Design of the source study,yes
+country,string,ISO 3166 country name,Country of the family/cohort as reported,if reported
+ancestry,string,free text as reported,Ethnicity/ancestry exactly as reported,if reported
+family_id,string,FAM-<pmid>-<n>,Family identifier; reuse the same ID when a family appears in several papers,yes
+individual_id,string,IND-<pmid>-<n>,Individual identifier inside the source (e.g. pedigree code III-2),yes
+duplicate_of,string,family_id,Filled when this family is the same as one already extracted,no
+sex,category,F | M | NR,Sex; NR = not reported,yes
+pedigree_position,string,free text,Generation/position in pedigree as reported,if reported
+gene,category,PSEN1 | PSEN2,Gene carrying the variant,yes
+hgvs_c_reported,string,as written,cDNA change exactly as written in the paper,if reported
+hgvs_p_reported,string,as written,Protein change exactly as written in the paper (e.g. E280A),yes
+hgvs_c_normalised,string,VariantValidator output,"Filled by notebook 02, not by hand",auto
+hgvs_p_normalised,string,VariantValidator output,"Filled by notebook 02, not by hand",auto
+codon,integer,1-467 (PSEN1) / 1-448 (PSEN2),First affected codon; filled by notebook 02,auto
+structural_region,string,N-term | TM1..TM9 | loop labels | C-term,Filled by notebook 02 from UniProt topology,auto
+variant_type,category,missense | in-frame indel | splice | frameshift | other,Variant consequence,yes
+apoe_genotype,category,e2/e2 | e2/e3 | e2/e4 | e3/e3 | e3/e4 | e4/e4 | NR,APOE genotype as reported; NR = not reported,yes
+apoe_method,string,free text,Genotyping method for APOE,if reported
+all_affected_apoe_genotyped,category,yes | no | NR,Whether the source genotyped APOE in all affected members (for sensitivity analysis),yes
+affected_status,category,affected | asymptomatic,Clinical status at last report,yes
+aao_years,number,years,Age at onset,if reported
+aao_definition,category,symptom | diagnosis | NR,How the source defined age at onset,yes
+parental_aao_years,number,years,Age at onset of the affected parent,if reported
+age_at_death_years,number,years,Age at death,if reported
+disease_duration_years,number,years,Disease duration as reported,if reported
+first_symptom,category,amnestic | behavioural | language | visuospatial | dysexecutive | other | NR,Initial cognitive/behavioural symptom,yes
+myoclonus,category,1 | 0 | NR,"1 = present, 0 = explicitly absent, NR = not reported",yes
+seizures,category,1 | 0 | NR,As above,yes
+spastic_paraparesis_pyramidal,category,1 | 0 | NR,Spastic paraparesis or other pyramidal signs,yes
+extrapyramidal,category,1 | 0 | NR,Extrapyramidal signs,yes
+cerebellar,category,1 | 0 | NR,Cerebellar signs,yes
+psychosis,category,1 | 0 | NR,Hallucinations or delusions,yes
+feature_ascertainment,category,systematic | reported_if_present | NR,Whether neurological features were systematically examined,yes
+mri_summary,string,free text,MRI findings as reported,if reported
+amyloid_pet,category,positive | negative | NR,Amyloid PET result,if reported
+csf_summary,string,free text,CSF biomarker findings as reported,if reported
+neuropathology,string,free text,"e.g. cotton wool plaques, CAA",if reported
+source_location,string,e.g. Table 2; Fig 1; p.5 para 3,Where in the paper each value was found,yes
+extractor,string,initials,Who extracted this row,yes
+notes,string,free text,Anything that needs a second look,no
