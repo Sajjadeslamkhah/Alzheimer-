@@ -55,7 +55,7 @@ The exact queries are in `scripts/run_search.py`. Re-running the script later re
 
 ## Running on Google Colab
 
-Start with notebook 00: it explains the one-time setup (a read-only GitHub token stored in Colab Secrets as `GITHUB_TOKEN`, because the repository is private) and creates the project folder `MyDrive/Alzheimer-` in Google Drive.
+Start with notebook 00: it clones this public repository into the Colab session and creates the project folder `MyDrive/Alzheimer-` in Google Drive.
 
 | Notebook | Purpose | Open |
 |---|---|---|
